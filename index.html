@@ -1,0 +1,2534 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="弱点38問ドリル">
+<meta name="theme-color" content="#ffffff">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%231b5e3a'/%3E%3Ctext x='90' y='82' font-family='sans-serif' font-size='44' font-weight='800' fill='%23ffffff' text-anchor='middle'%3E38問%3C/text%3E%3Ctext x='90' y='128' font-family='sans-serif' font-size='24' font-weight='700' fill='%23fde68a' text-anchor='middle'%3E弱点特訓%3C/text%3E%3C/svg%3E">
+<title>弱点19単元 集中特訓ドリル38問｜iPhone版</title>
+<style>
+  :root {
+    --primary: #1b5e3a;
+    --primary-light: #2b7a4f;
+    --primary-pale: #eaf5ef;
+    --accent: #d97706;
+    --accent-pale: #fef3c7;
+    --danger: #dc2626;
+    --danger-pale: #fef2f2;
+    --success: #15803d;
+    --success-pale: #ecfdf5;
+    --info: #1d4ed8;
+    --info-pale: #eff6ff;
+    --star: #f59e0b;
+    --star-pale: #fffbeb;
+    --bg: #f4f6f5;
+    --card: #ffffff;
+    --text: #111827;
+    --sub: #4b5563;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --border-strong: #d1d5db;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 16px rgba(17,24,39,0.07);
+    --sat: env(safe-area-inset-top, 0px);
+    --sab: env(safe-area-inset-bottom, 0px);
+    --sal: env(safe-area-inset-left, 0px);
+    --sar: env(safe-area-inset-right, 0px);
+    --header-h: 54px;
+    --bottom-h: 68px;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-text-size-adjust: 100%;
+    overscroll-behavior-y: none;
+  }
+
+  button, input, textarea {
+    font-family: inherit;
+    touch-action: manipulation;
+  }
+
+  .hidden { display: none !important; }
+
+  /* ===== Top Header (iOS Native Style) ===== */
+  .app-header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border-bottom: 1px solid var(--border);
+    padding-top: var(--sat);
+  }
+  .header-row {
+    max-width: 560px;
+    margin: 0 auto;
+    height: var(--header-h);
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .brand-title {
+    font-size: 1.02rem;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .brand-badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    background: var(--primary-pale);
+    color: var(--primary);
+    padding: 2px 7px;
+    border-radius: 999px;
+  }
+
+  .hdr-btn {
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    font-size: 0.92rem;
+    font-weight: 700;
+    padding: 8px 6px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .hdr-btn:active { background: var(--primary-pale); }
+
+  .hdr-center-pill {
+    border: 1px solid var(--border);
+    background: #f9fafb;
+    color: var(--text);
+    font-size: 0.86rem;
+    font-weight: 800;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .hdr-center-pill:active { background: #eef2f0; }
+
+  .hdr-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .timer-pill {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--sub);
+    font-variant-numeric: tabular-nums;
+    background: #f3f4f6;
+    padding: 4px 9px;
+    border-radius: 999px;
+  }
+  .streak-pill {
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: #b45309;
+    background: var(--accent-pale);
+    padding: 4px 8px;
+    border-radius: 999px;
+    animation: popIn 0.22s ease;
+  }
+  @keyframes popIn {
+    0% { transform: scale(0.75); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  .top-progress-track {
+    width: 100%;
+    height: 3px;
+    background: #e5e7eb;
+    overflow: hidden;
+  }
+  .top-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--primary), #34a853);
+    transition: width 0.25s ease;
+  }
+
+  /* ===== Main Scroll Area ===== */
+  .main-wrap {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: calc(var(--sat) + var(--header-h) + 14px) 14px calc(var(--sab) + 28px);
+    min-height: 100dvh;
+  }
+  body.in-drill .main-wrap {
+    padding-bottom: calc(var(--sab) + var(--bottom-h) + 24px);
+  }
+  body.in-drill.memo-dock-open .main-wrap {
+    padding-bottom: calc(44dvh + var(--sab) + 24px);
+  }
+
+  /* ===== Cards & Components ===== */
+  .card {
+    background: var(--card);
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    padding: 16px;
+    margin-bottom: 12px;
+  }
+
+  /* Home Hero Mastery Card */
+  .hero-card {
+    background: linear-gradient(135deg, #1b5e3a 0%, #247348 100%);
+    color: #fff;
+    border: none;
+    box-shadow: var(--shadow-md);
+    padding: 18px;
+  }
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .hero-label { font-size: 0.78rem; opacity: 0.88; font-weight: 600; }
+  .hero-num { font-size: 1.75rem; font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums; }
+  .hero-num small { font-size: 0.9rem; font-weight: 600; opacity: 0.88; margin-left: 3px; }
+  .hero-stats {
+    display: flex;
+    gap: 8px;
+    font-size: 0.76rem;
+    font-weight: 700;
+  }
+  .hero-chip {
+    background: rgba(255,255,255,0.18);
+    padding: 4px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .hero-bar {
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.22);
+    overflow: hidden;
+  }
+  .hero-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: #fde047;
+    transition: width 0.35s ease;
+  }
+
+  /* Resume Banner */
+  .resume-card {
+    background: #fffbeb;
+    border: 1.5px solid #f59e0b;
+    padding: 14px 16px;
+  }
+  .resume-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .resume-tag {
+    font-size: 0.76rem;
+    font-weight: 800;
+    color: #b45309;
+    background: #fef3c7;
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+  .resume-meta {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 10px;
+  }
+  .resume-actions {
+    display: flex;
+    gap: 8px;
+  }
+
+  /* Revenge Card */
+  .revenge-card {
+    background: #fef2f2;
+    border: 1.5px solid #fca5a5;
+    padding: 14px 16px;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    transition: transform 0.12s ease;
+  }
+  .revenge-card:active { transform: scale(0.985); }
+  .revenge-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .revenge-title {
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: #991b1b;
+  }
+  .revenge-count {
+    background: var(--danger);
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-variant-numeric: tabular-nums;
+  }
+  .revenge-sub {
+    font-size: 0.8rem;
+    color: #7f1d1d;
+    margin-top: 4px;
+  }
+  .revenge-empty {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    padding: 12px 14px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+    font-size: 0.84rem;
+    color: #166534;
+    font-weight: 600;
+  }
+
+  .sec-title {
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: var(--sub);
+    margin: 14px 2px 8px;
+    letter-spacing: 0.02em;
+  }
+
+  /* Mode Segmented Control */
+  .seg-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    background: #e5e7eb;
+    padding: 4px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+  }
+  .seg-btn {
+    border: none;
+    background: transparent;
+    color: var(--sub);
+    font-size: 0.86rem;
+    font-weight: 700;
+    padding: 9px 6px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .seg-btn.active {
+    background: #fff;
+    color: var(--primary);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  .opt-toggle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    font-size: 0.88rem;
+    font-weight: 600;
+  }
+  .switch {
+    position: relative;
+    width: 46px;
+    height: 26px;
+    flex-shrink: 0;
+  }
+  .switch input { opacity: 0; width: 0; height: 0; }
+  .slider {
+    position: absolute; inset: 0;
+    background: #d1d5db;
+    border-radius: 999px;
+    transition: 0.2s;
+    cursor: pointer;
+  }
+  .slider:before {
+    content: "";
+    position: absolute;
+    width: 22px; height: 22px;
+    left: 2px; top: 2px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    transition: 0.2s;
+  }
+  .switch input:checked + .slider { background: var(--primary); }
+  .switch input:checked + .slider:before { transform: translateX(20px); }
+
+  /* Part List Cards (1-tap launch!) */
+  .part-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .part-item {
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: 15px;
+    padding: 14px 15px;
+    cursor: pointer;
+    transition: transform 0.12s ease, border-color 0.15s ease;
+  }
+  .part-item:active { transform: scale(0.985); border-color: var(--primary); background: #f8fbf9; }
+  .part-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .part-name {
+    font-size: 0.96rem;
+    font-weight: 800;
+    color: var(--text);
+  }
+  .part-badge {
+    font-size: 0.76rem;
+    font-weight: 800;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--primary-pale);
+    color: var(--primary);
+    white-space: nowrap;
+  }
+  .part-desc {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin: 4px 0 8px;
+    line-height: 1.45;
+  }
+  .part-prog-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .part-bar {
+    flex: 1;
+    height: 6px;
+    border-radius: 999px;
+    background: #edf1ef;
+    overflow: hidden;
+  }
+  .part-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--primary-light);
+    transition: width 0.3s ease;
+  }
+  .part-prog-txt {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--sub);
+    font-variant-numeric: tabular-nums;
+    min-width: 58px;
+    text-align: right;
+  }
+
+  /* Buttons */
+  .btn {
+    border: none;
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-size: 0.94rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: transform 0.1s ease, opacity 0.15s ease;
+  }
+  .btn:active:not(:disabled) { transform: scale(0.97); }
+  .btn:disabled { opacity: 0.4; cursor: default; }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-accent { background: var(--accent); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; }
+  .btn-soft { background: #eef1ef; color: var(--text); }
+  .btn-outline { background: #fff; color: var(--sub); border: 1px solid var(--border-strong); }
+  .btn-sm { padding: 8px 12px; font-size: 0.84rem; border-radius: 10px; }
+  .btn-block { width: 100%; }
+
+  /* ===== Drill Question Screen ===== */
+  .q-head-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .q-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .tag-part {
+    font-size: 0.74rem;
+    font-weight: 800;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--primary-pale);
+    color: var(--primary);
+  }
+  .tag-topic {
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: #eef2ff;
+    color: #3730a3;
+  }
+  .tag-wrong {
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: var(--danger-pale);
+    color: var(--danger);
+  }
+
+  .star-btn {
+    border: 1.5px solid var(--border-strong);
+    background: #fff;
+    color: var(--muted);
+    border-radius: 999px;
+    padding: 5px 11px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+  }
+  .star-btn.starred {
+    border-color: var(--star);
+    background: var(--star-pale);
+    color: #b45309;
+  }
+
+  .hint-drawer {
+    background: var(--info-pale);
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+    padding: 11px 13px;
+    margin-bottom: 12px;
+    font-size: 0.88rem;
+    color: #1e3a8a;
+    line-height: 1.55;
+  }
+
+  .q-stem {
+    font-size: 1.03rem;
+    font-weight: 700;
+    line-height: 1.7;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+  .q-stem u, .u-line {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--primary);
+  }
+
+  .q-quote {
+    background: #f8fafc;
+    border-left: 3.5px solid var(--primary-light);
+    padding: 10px 13px;
+    margin: 10px 0 12px;
+    border-radius: 0 10px 10px 0;
+    font-size: 0.92rem;
+    line-height: 1.65;
+  }
+
+  .table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 10px 0 12px;
+  }
+  .q-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .q-table th, .q-table td {
+    border: 1px solid #cbd5e1;
+    padding: 7px 8px;
+    text-align: right;
+  }
+  .q-table th {
+    background: var(--primary-pale);
+    color: var(--primary);
+    text-align: center;
+    font-weight: 800;
+    font-size: 0.82rem;
+  }
+  .q-table td:first-child {
+    text-align: left;
+    font-weight: 700;
+  }
+
+  /* Choices */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .opt-item {
+    width: 100%;
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    border: 1.5px solid var(--border-strong);
+    background: #fff;
+    color: var(--text);
+    text-align: left;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    cursor: pointer;
+    transition: transform 0.08s ease, background 0.12s ease, border-color 0.12s ease;
+  }
+  .opt-item:active:not(:disabled) { transform: scale(0.985); background: #f3f7f5; }
+  .opt-item.selected {
+    border-color: var(--primary);
+    background: var(--primary-pale);
+    font-weight: 700;
+  }
+  .opt-item.correct-ans {
+    border-color: var(--success);
+    background: var(--success-pale);
+    font-weight: 700;
+  }
+  .opt-item.wrong-ans {
+    border-color: var(--danger);
+    background: var(--danger-pale);
+  }
+  .opt-num {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #f3f4f6;
+    color: var(--sub);
+    font-weight: 800;
+    font-size: 0.86rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .opt-item.selected .opt-num { background: var(--primary); color: #fff; }
+  .opt-item.correct-ans .opt-num { background: var(--success); color: #fff; }
+  .opt-item.wrong-ans .opt-num { background: var(--danger); color: #fff; }
+
+  /* Instant Feedback */
+  .instant-fb {
+    margin-top: 14px;
+    padding: 14px;
+    border-radius: 14px;
+    font-size: 0.91rem;
+    line-height: 1.65;
+    animation: fadeUp 0.18s ease;
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .instant-fb.ok { background: var(--success-pale); border: 1.5px solid #86efac; }
+  .instant-fb.ng { background: var(--danger-pale); border: 1.5px solid #fca5a5; }
+  .fb-head {
+    font-weight: 800;
+    font-size: 1rem;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .fb-badge {
+    font-size: 0.74rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #fff;
+    font-weight: 800;
+  }
+  .instant-fb code, .exp-box code {
+    background: rgba(17,24,39,0.06);
+    padding: 1px 5px;
+    border-radius: 5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.88em;
+  }
+
+  /* ===== Bottom Fixed Thumb Action Bar ===== */
+  .bottom-bar {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 120;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border-top: 1px solid var(--border);
+    padding: 8px 12px calc(8px + var(--sab));
+  }
+  .bottom-bar-inner {
+    max-width: 560px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 64px 72px 72px 1fr;
+    gap: 8px;
+    align-items: center;
+  }
+  .tb-btn {
+    height: 48px;
+    border-radius: 13px;
+    border: 1px solid var(--border);
+    background: #f9fafb;
+    color: var(--text);
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    position: relative;
+  }
+  .tb-btn:active:not(:disabled) { transform: scale(0.96); background: #eef1ef; }
+  .tb-btn:disabled { opacity: 0.35; }
+  .tb-btn .ico { font-size: 1.05rem; line-height: 1; }
+  .tb-btn.active {
+    background: var(--info-pale);
+    border-color: #93c5fd;
+    color: var(--info);
+  }
+  .tb-btn.has-memo::after {
+    content: "";
+    position: absolute;
+    top: 6px; right: 8px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .tb-next {
+    height: 48px;
+    border-radius: 13px;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    font-size: 0.96rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+  }
+  .tb-next:active { transform: scale(0.97); }
+  .tb-next.accent { background: var(--accent); }
+  .tb-next.pulse { box-shadow: 0 0 0 3px rgba(27,94,58,0.22); }
+
+  /* ===== Finger Scratchpad (Dock & Overlay Modes) ===== */
+  .memo-panel {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 200;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border-top: 2px solid var(--primary);
+    box-shadow: 0 -8px 28px rgba(0,0,0,0.16);
+    height: calc(44dvh + var(--sab));
+    padding-bottom: var(--sab);
+    transition: height 0.2s ease, background 0.2s ease;
+  }
+  .memo-panel.overlay-mode {
+    top: calc(var(--sat) + var(--header-h));
+    height: auto;
+    background: rgba(255,255,255,0.22);
+    border-top: 2px solid var(--info);
+    box-shadow: none;
+  }
+  .memo-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 8px 10px;
+    background: rgba(248,250,252,0.96);
+    border-bottom: 1px solid var(--border);
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+  .memo-tools-left, .memo-tools-right {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+  .m-btn {
+    border: 1px solid var(--border-strong);
+    background: #fff;
+    color: var(--text);
+    border-radius: 9px;
+    padding: 6px 9px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .m-btn.active {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .m-btn.red.active {
+    background: var(--danger);
+    border-color: var(--danger);
+    color: #fff;
+  }
+  .m-btn.close-btn {
+    background: #111827;
+    color: #fff;
+    border-color: #111827;
+  }
+  .memo-canvas-wrap {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    background-image:
+      linear-gradient(to right, rgba(27,94,58,0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(27,94,58,0.06) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+  .memo-panel.overlay-mode .memo-canvas-wrap {
+    background-image: none;
+  }
+  #memoCanvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    touch-action: none;
+    cursor: crosshair;
+  }
+  .memo-hint-watermark {
+    position: absolute;
+    left: 12px; bottom: 8px;
+    font-size: 0.72rem;
+    color: rgba(107,114,128,0.65);
+    pointer-events: none;
+    user-select: none;
+  }
+
+  /* ===== Problem Map Bottom Sheet ===== */
+  .sheet-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 250;
+    background: rgba(17,24,39,0.45);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .sheet-box {
+    width: 100%;
+    max-width: 560px;
+    max-height: 75dvh;
+    background: #fff;
+    border-radius: 20px 20px 0 0;
+    padding: 16px 16px calc(18px + var(--sab));
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .sheet-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .sheet-title { font-size: 0.98rem; font-weight: 800; }
+  .map-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    overflow-y: auto;
+    padding-bottom: 6px;
+  }
+  .map-dot {
+    height: 44px;
+    border-radius: 11px;
+    border: 1.5px solid var(--border-strong);
+    background: #fff;
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: var(--text);
+    cursor: pointer;
+    position: relative;
+  }
+  .map-dot.cur { border-color: var(--primary); box-shadow: 0 0 0 2px rgba(27,94,58,0.25); }
+  .map-dot.ok { background: var(--success); border-color: var(--success); color: #fff; }
+  .map-dot.ng { background: var(--danger); border-color: var(--danger); color: #fff; }
+  .map-dot.ans { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .map-dot.starred::after {
+    content: "★";
+    position: absolute;
+    top: 1px; right: 3px;
+    font-size: 0.62rem;
+    color: #fbbf24;
+  }
+
+  /* ===== Result Screen ===== */
+  .res-hero {
+    text-align: center;
+    padding: 22px 16px;
+    background: linear-gradient(135deg, var(--primary-pale), #ffffff);
+    border: 1.5px solid #c6e6d3;
+  }
+  .res-score {
+    font-size: 2.3rem;
+    font-weight: 900;
+    color: var(--primary);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.15;
+    margin: 6px 0;
+  }
+  .res-sub { font-size: 0.86rem; color: var(--sub); font-weight: 600; }
+  .res-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .res-actions-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .filter-tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .f-tab {
+    flex: 1;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--sub);
+    border-radius: 10px;
+    padding: 8px 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .f-tab.active {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+
+  .review-item {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 10px;
+  }
+  .review-item.ok { border-left: 4.5px solid var(--success); }
+  .review-item.ng { border-left: 4.5px solid var(--danger); }
+  .exp-box {
+    margin-top: 8px;
+    padding: 10px 12px;
+    background: #f8fafc;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    font-size: 0.87rem;
+    line-height: 1.6;
+  }
+
+  /* Data backup details */
+  details.data-box {
+    margin-top: 16px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px 14px;
+    font-size: 0.84rem;
+    color: var(--sub);
+  }
+  details.data-box summary {
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  details.data-box summary::-webkit-details-marker { display: none; }
+  .backup-ta {
+    width: 100%;
+    height: 76px;
+    margin: 8px 0;
+    padding: 8px;
+    border: 1px solid var(--border-strong);
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: ui-monospace, monospace;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(var(--sab) + var(--bottom-h) + 18px);
+    transform: translateX(-50%) translateY(16px);
+    z-index: 300;
+    background: rgba(17,24,39,0.92);
+    color: #fff;
+    padding: 9px 16px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    white-space: nowrap;
+  }
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== FIXED TOP HEADER ===== -->
+<header class="app-header">
+  <!-- Home header -->
+  <div class="header-row" id="hdrHome">
+    <div class="brand-title">
+      弱点38問ドリル <span class="brand-badge">iPhone版</span>
+    </div>
+    <span style="font-size:0.78rem; color:var(--muted); font-weight:700;" id="hdrSaveState">💾 自動保存ON</span>
+  </div>
+  <!-- Drill header -->
+  <div class="header-row hidden" id="hdrDrill">
+    <button class="hdr-btn" id="backMenuBtn" type="button">‹ 戻る</button>
+    <button class="hdr-center-pill" id="openMapBtn" type="button">
+      <span id="hdrProg">1 / 38</span> <span style="font-size:0.72rem; color:var(--muted);">▼</span>
+    </button>
+    <div class="hdr-right">
+      <span class="streak-pill hidden" id="streakPill">🔥2</span>
+      <span class="timer-pill" id="hdrTimer">00:00</span>
+    </div>
+  </div>
+  <!-- Progress track -->
+  <div class="top-progress-track hidden" id="topProgTrack">
+    <div class="top-progress-fill" id="topProgFill"></div>
+  </div>
+</header>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main class="main-wrap">
+
+  <!-- HOME SCREEN -->
+  <section id="homeScreen">
+    <!-- Mastery Hero -->
+    <div class="card hero-card">
+      <div class="hero-top">
+        <div>
+          <div class="hero-label">弱点19単元・全38問の習得状況</div>
+          <div class="hero-num"><span id="heroMastered">0</span><small>/ 38問（<span id="heroPct">0</span>%）</small></div>
+        </div>
+        <div class="hero-stats">
+          <span class="hero-chip" id="heroToday">今日 0問</span>
+        </div>
+      </div>
+      <div class="hero-bar"><div class="hero-bar-fill" id="heroBarFill" style="width:0%"></div></div>
+    </div>
+
+    <!-- Resume Unfinished Session Banner -->
+    <div class="card resume-card hidden" id="resumeCard">
+      <div class="resume-head">
+        <span class="resume-tag">⏯ 途中セーブあり</span>
+        <span style="font-size:0.74rem; color:#92400e;" id="resumeTime"></span>
+      </div>
+      <div class="resume-meta" id="resumeMeta"></div>
+      <div class="resume-actions">
+        <button class="btn btn-accent btn-sm" id="resumeBtn" type="button" style="flex:1;">続きから再開する</button>
+        <button class="btn btn-outline btn-sm" id="discardResumeBtn" type="button">破棄</button>
+      </div>
+    </div>
+
+    <!-- Revenge Stock Card -->
+    <button class="card revenge-card hidden" id="revengeCard" type="button">
+      <div class="revenge-top">
+        <span class="revenge-title">🔥 間違い・苦手 集中リベンジ</span>
+        <span class="revenge-count" id="revengeCount">0問</span>
+      </div>
+      <div class="revenge-sub" id="revengeSub">タップして苦手問題だけを一気に潰す</div>
+    </button>
+    <div class="revenge-empty hidden" id="revengeEmpty">
+      ✨ 間違い・苦手ストックは 0問 です！新しいパートに挑戦しましょう。
+    </div>
+
+    <!-- Mode & Options -->
+    <div class="sec-title">学習モード</div>
+    <div class="seg-wrap">
+      <button class="seg-btn active" data-mode="instant" type="button">⚡ 1問ごと即解説</button>
+      <button class="seg-btn" data-mode="test" type="button">⏱ まとめ採点テスト</button>
+    </div>
+    <div class="opt-toggle-row">
+      <span>🔀 問題をシャッフルして出題</span>
+      <label class="switch">
+        <input type="checkbox" id="shuffleToggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <!-- Part Selector (1-Tap Start!) -->
+    <div class="sec-title">パートをタップしてスタート</div>
+    <div class="part-list" id="partList"></div>
+
+    <!-- Data Management & iPhone Guide -->
+    <details class="data-box">
+      <summary>
+        <span>⚙️ セーブデータ管理・ホーム画面追加のコツ</span>
+        <span>▼</span>
+      </summary>
+      <div style="margin-top:10px; line-height:1.6;">
+        <strong>📱 アプリ感覚で使うコツ：</strong>Safari下部の共有ボタン（□↑）→「ホーム画面に追加」をしておくと、全画面＆オフラインでサクッと開けます。<br>
+        <strong>💾 バックアップ：</strong>進捗は自動でこのiPhoneに保存されますが、別ブラウザ移行時は下のコードで引き継げます。
+        <div style="display:flex; gap:8px; margin-top:8px;">
+          <button class="btn btn-soft btn-sm" id="exportBtn" type="button" style="flex:1;">セーブコードを出力</button>
+          <button class="btn btn-soft btn-sm" id="importBtn" type="button" style="flex:1;">コードから復元</button>
+        </div>
+        <textarea class="backup-ta hidden" id="backupTa" placeholder="ここにセーブコードを貼り付けて「コードから復元」をタップ"></textarea>
+        <div style="margin-top:10px; padding-top:10px; border-top:1px solid var(--border); text-align:right;">
+          <button class="btn btn-outline btn-sm" id="resetAllBtn" type="button" style="color:var(--danger); border-color:#fca5a5;">進捗データを初期化</button>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- DRILL SCREEN -->
+  <section id="drillScreen" class="hidden">
+    <div class="card" id="questionCard">
+      <div class="q-head-row">
+        <div class="q-tags">
+          <span class="tag-part" id="qPart"></span>
+          <span class="tag-topic" id="qTopic"></span>
+          <span class="tag-wrong hidden" id="qWrongTag">前回×</span>
+        </div>
+        <button class="star-btn" id="starBtn" type="button">☆ 苦手</button>
+      </div>
+
+      <div class="hint-drawer hidden" id="hintBox"></div>
+      <div class="q-stem" id="qStem"></div>
+      <div id="qExtra"></div>
+      <div class="options-list" id="optionsList"></div>
+      <div class="instant-fb hidden" id="instantFb"></div>
+    </div>
+  </section>
+
+  <!-- RESULT SCREEN -->
+  <section id="resultScreen" class="hidden">
+    <div class="card res-hero">
+      <div style="font-size:0.84rem; font-weight:700; color:var(--sub);" id="resPartTitle"></div>
+      <div class="res-score" id="scoreBig">0 / 0</div>
+      <div class="res-sub" id="scoreSub"></div>
+      <div class="res-actions">
+        <button class="btn btn-danger btn-block hidden" id="retryWrongBtn" type="button">🔥 間違えた問題だけ即リベンジ</button>
+        <div class="res-actions-row">
+          <button class="btn btn-primary" id="retrySameBtn" type="button">もう1周する</button>
+          <button class="btn btn-soft" id="goMenuBtn" type="button">メニューへ</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec-title">振り返り・解説一覧</div>
+    <div class="filter-tabs" id="reviewFilterTabs">
+      <button class="f-tab active" data-filter="all" type="button">すべて</button>
+      <button class="f-tab" data-filter="wrong" type="button">❌ 不正解</button>
+      <button class="f-tab" data-filter="starred" type="button">★ 苦手</button>
+    </div>
+    <div id="reviewList"></div>
+  </section>
+
+</main>
+
+<!-- ===== BOTTOM FIXED THUMB BAR (DRILL ONLY) ===== -->
+<nav class="bottom-bar hidden" id="bottomBar">
+  <div class="bottom-bar-inner">
+    <button class="tb-btn" id="prevBtn" type="button">
+      <span class="ico">‹</span><span>前へ</span>
+    </button>
+    <button class="tb-btn" id="hintBtn" type="button">
+      <span class="ico">💡</span><span>ヒント</span>
+    </button>
+    <button class="tb-btn" id="memoBtn" type="button">
+      <span class="ico">✏️</span><span>メモ</span>
+    </button>
+    <button class="tb-next" id="nextBtn" type="button">次の問題 ›</button>
+    <button class="tb-next accent hidden" id="finishBtn" type="button">結果を見る ›</button>
+  </div>
+</nav>
+
+<!-- ===== FINGER SCRATCHPAD (DOCK / OVERLAY) ===== -->
+<section class="memo-panel hidden" id="memoPanel">
+  <div class="memo-toolbar">
+    <div class="memo-tools-left">
+      <button class="m-btn active" id="penBlackBtn" type="button">黒</button>
+      <button class="m-btn red" id="penRedBtn" type="button">赤</button>
+      <button class="m-btn" id="eraserBtn" type="button">消ゴム</button>
+      <button class="m-btn" id="undoBtn" type="button">↩戻す</button>
+      <button class="m-btn" id="clearMemoBtn" type="button">全消</button>
+    </div>
+    <div class="memo-tools-right">
+      <button class="m-btn" id="memoModeBtn" type="button">透過</button>
+      <button class="m-btn close-btn" id="closeMemoBtn" type="button">閉じる</button>
+    </div>
+  </div>
+  <div class="memo-canvas-wrap" id="memoCanvasWrap">
+    <canvas id="memoCanvas"></canvas>
+    <div class="memo-hint-watermark" id="memoWatermark">指でメモ：順序「＞」や倍算をサッと書けます</div>
+  </div>
+</section>
+
+<!-- ===== PROBLEM MAP BOTTOM SHEET ===== -->
+<div class="sheet-backdrop hidden" id="mapSheet">
+  <div class="sheet-box">
+    <div class="sheet-head">
+      <span class="sheet-title">問題ジャンプ（タップで移動）</span>
+      <button class="btn btn-soft btn-sm" id="closeMapBtn" type="button">閉じる</button>
+    </div>
+    <div class="map-grid" id="mapGrid"></div>
+  </div>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast"></div>
+
+<script>
+const STORAGE_KEY = "fnk_drill38_iphone_v1";
+
+const PARTS_META = [
+  { key: "ALL", title: "🔥 全パート一気通し", badge: "38問", desc: "弱点19単元すべてを総復習（目安25〜30分）" },
+  { key: "A",   title: "Part A：暗記で即＋6点", badge: "12問", desc: "被選挙権・直接請求・条例罰則・法定受託事務・社会権・景気/為替" },
+  { key: "B",   title: "Part B：論理・数的の型", badge: "12問", desc: "対応・順序・ベン図・平均・利益算・旅人算（計算メモ推奨！）" },
+  { key: "C",   title: "Part C：割り算を捨てる資料分析", badge: "6問", desc: "単位当たり量（倍算）・連続増減率・6割/7割判定（透過メモ◎）" },
+  { key: "D",   title: "Part D：文章・英語の頻出ワナ", badge: "8問", desc: "誤字四字熟語・行政カタカナ語・曖昧な修飾語・前置詞 at/on/in" }
+];
+
+const DRILL_QUESTIONS = [
+  // ========== PART A: 暗記で即＋6点（12問） ==========
+  {
+    id: 1, part: "A", partLabel: "Part A：暗記", topic: "地方参政権・被選挙権①",
+    hint: "鉄則：「30歳は知事だけ」「3か月の住所要件は議員だけ（首長は不要）」",
+    stem: "都道府県知事および市町村長の被選挙権に関する記述として、正しいものはどれか。",
+    extra: "",
+    options: [
+      "都道府県知事は満30歳以上、市町村長は満25歳以上であり、いずれも住所要件はない。",
+      "都道府県知事・市町村長ともに満30歳以上であり、3か月以上の住所要件がある。",
+      "都道府県知事・市町村長ともに満25歳以上であり、住所要件はない。",
+      "都道府県知事は満30歳以上で住所要件はないが、市町村長は3か月以上の住所要件がある。"
+    ],
+    answer: 0,
+    explanation: "<strong>正答：1</strong><br>知事＝満30歳以上・住所不要、市町村長＝満25歳以上・住所不要。他県・他市町村からでも立候補できるのがポイント！"
+  },
+  {
+    id: 2, part: "A", partLabel: "Part A：暗記", topic: "地方参政権・被選挙権②",
+    hint: "地方議会議員は「満25歳以上＋引き続き3か月以上の住所要件あり」。選挙権は「満18歳以上＋3か月以上の住所要件あり」。",
+    stem: "地方公共団体の選挙権・被選挙権に関する次の文ア・イの正誤の組合せとして、正しいものはどれか。",
+    extra: `<div class="q-quote">ア：都道府県議会議員に立候補するには、満25歳以上かつその都道府県の区域内に引き続き3か月以上住所を有する必要がある。<br>イ：市町村長選挙で投票するためには、満18歳以上であれば転入直後（1か月未満）でも選挙権が与えられる。</div>`,
+    options: ["ア：正　イ：正", "ア：正　イ：誤", "ア：誤　イ：正", "ア：誤　イ：誤"],
+    answer: 1,
+    explanation: "<strong>正答：2（ア正・イ誤）</strong><br>ア○：議会議員は「25歳以上＋3か月以上住所」。イ×：地方選挙の選挙権にも引き続き3か月以上の住所要件が必要。"
+  },
+  {
+    id: 3, part: "A", partLabel: "Part A：暗記", topic: "直接請求①（署名数）",
+    hint: "鉄則：「条例・監査（穏やか）＝50分の1」「解散・解職リコール（重い）＝3分の1」",
+    stem: "住民の直接請求において、必要となる署名数が「選挙権を有する者の50分の1以上」であるものの組合せとして、正しいものはどれか。",
+    extra: `<div class="q-quote">ア：条例の制定・改廃請求<br>イ：議会の解散請求<br>ウ：事務の監査請求<br>エ：長の解職請求</div>`,
+    options: ["ア、イ", "ア、ウ", "イ、エ", "ウ、エ"],
+    answer: 1,
+    explanation: "<strong>正答：2（ア、ウ）</strong><br>条例の制定改廃（ア）と事務監査（ウ）は<strong>50分の1以上</strong>。議会解散（イ）と長・議員の解職（エ）は原則<strong>3分の1以上</strong>。"
+  },
+  {
+    id: 4, part: "A", partLabel: "Part A：暗記", topic: "直接請求②（請求先）",
+    hint: "条例→長、事務監査→監査委員、議会解散＆議員・長リコール→選挙管理委員会。",
+    stem: "直接請求の「請求内容」と「請求先」の組合せとして、<u>誤っているもの</u>はどれか。",
+    extra: "",
+    options: [
+      "条例の制定・改廃請求 ―― 地方公共団体の長",
+      "事務の監査請求 ―― 監査委員",
+      "長の解職請求（リコール） ―― 選挙管理委員会",
+      "議会の解散請求 ―― 地方公共団体の長"
+    ],
+    answer: 3,
+    explanation: "<strong>正答：4</strong><br>議会の解散請求や議員・長の解職請求は、住民投票を伴うため<strong>選挙管理委員会</strong>へ請求する（長ではない）。"
+  },
+  {
+    id: 5, part: "A", partLabel: "Part A：暗記", topic: "条例と規則・罰則①",
+    hint: "条例の罰則上限＝「2年以下の懲役/禁錮」「100万円以下の罰金」「5万円以下の過料」。",
+    stem: "地方自治法上、条例に設けることができる罰則の上限として、正しい組合せはどれか。",
+    extra: "",
+    options: [
+      "2年以下の懲役（拘禁刑）もしくは禁錮、または100万円以下の罰金",
+      "1年以下の懲役（拘禁刑）もしくは禁錮、または50万円以下の罰金",
+      "5年以下の懲役（拘禁刑）もしくは禁錮、または500万円以下の罰金",
+      "条例では刑事罰（懲役・罰金）は科せず、5万円以下の過料のみ"
+    ],
+    answer: 0,
+    explanation: "<strong>正答：1</strong><br>地方自治法第14条第3項：<strong>2年以下の懲役（拘禁刑）・禁錮、100万円以下の罰金</strong>、拘留・科料・没収、5万円以下の過料まで科せる。"
+  },
+  {
+    id: 6, part: "A", partLabel: "Part A：暗記", topic: "条例と規則・罰則②",
+    hint: "効力順位：憲法 ＞ 法律 ＞ 政令 ＞ 条例 ＞ 規則。規則は長が単独で制定。",
+    stem: "条例および規則に関する記述として、<u>誤っているもの</u>はどれか。",
+    extra: "",
+    options: [
+      "条例は議会の議決を経て制定されるが、規則は地方公共団体の長がその権限に属する事務について制定する。",
+      "条例は、国の法律に違反しない範囲内で制定することができる。",
+      "規則には、条例と同等の上限（2年以下の懲役・100万円以下の罰金）の罰則を設けることができる。",
+      "条例は、国の内閣が制定する政令よりも効力が劣る。"
+    ],
+    answer: 2,
+    explanation: "<strong>正答：3</strong><br>規則で科せるのは<strong>5万円以下の過料</strong>のみ（懲役や罰金などの刑事罰は議会の議決を経る「条例」でなければ科せない！）。"
+  },
+  {
+    id: 7, part: "A", partLabel: "Part A：暗記", topic: "自治事務と法定受託事務①",
+    hint: "全国一律の国の仕事＝法定受託事務（国政選挙・パスポート・戸籍・生活保護・国勢調査）。",
+    stem: "次のうち、地方自治法上の「法定受託事務」に該当するものはどれか。",
+    extra: "",
+    options: [
+      "公立小中学校の設置・管理",
+      "戸籍に関する事務",
+      "市町村の都市計画の決定",
+      "家庭ごみの収集・処理"
+    ],
+    answer: 1,
+    explanation: "<strong>正答：2（戸籍事務）</strong><br>戸籍・旅券・国政選挙・生活保護・国勢調査は<strong>法定受託事務</strong>。学校・都市計画・ごみ処理・介護保険は<strong>自治事務</strong>。"
+  },
+  {
+    id: 8, part: "A", partLabel: "Part A：暗記", topic: "自治事務と法定受託事務②",
+    hint: "自治事務＝地域の事情に合わせて行う事務（学校・都市計画・介護保険・公園等）。",
+    stem: "次のア〜エのうち、「自治事務」の組合せとして正しいものはどれか。",
+    extra: `<div class="q-quote">ア：旅券（パスポート）の発給<br>イ：介護保険の運営<br>ウ：生活保護の決定・実施<br>エ：公立図書館の設置・管理</div>`,
+    options: ["ア、ウ", "ア、エ", "イ、ウ", "イ、エ"],
+    answer: 3,
+    explanation: "<strong>正答：4（イ、エ）</strong><br>旅券発給（ア）と生活保護（ウ）は法定受託事務。介護保険（イ）と公立図書館（エ）は自治事務。"
+  },
+  {
+    id: 9, part: "A", partLabel: "Part A：暗記", topic: "憲法の基本的人権（社会権）①",
+    hint: "社会権は4つだけ暗記！「生・教・勤・労」（生存権・教育を受ける権利・勤労の権利・労働基本権）。",
+    stem: "日本国憲法が保障する「社会権」に該当するものはどれか。",
+    extra: "",
+    options: [
+      "学問の自由（第23条）",
+      "居住・移転及び職業選択の自由（第22条）",
+      "労働基本権（団結権・団体交渉権・団体行動権）（第28条）",
+      "財産権の保障（第29条）"
+    ],
+    answer: 2,
+    explanation: "<strong>正答：3（労働基本権）</strong><br>社会権＝<strong>生存権（25条）・教育を受ける権利（26条）・勤労の権利（27条）・労働基本権（28条）</strong>の4つだけ！1は精神的自由権、2・4は経済的自由権。"
+  },
+  {
+    id: 10, part: "A", partLabel: "Part A：暗記", topic: "憲法の基本的人権（社会権）②",
+    hint: "社会権4つ（生・教・勤・労）以外は自由権・参政権・請求権。",
+    stem: "次のア〜エの権利のうち、日本国憲法上の「社会権」に含まれないものの組合せはどれか。",
+    extra: `<div class="q-quote">ア：生存権　　イ：表現の自由<br>ウ：勤労の権利　　エ：信教の自由</div>`,
+    options: ["ア、ウ", "ア、エ", "イ、ウ", "イ、エ"],
+    answer: 3,
+    explanation: "<strong>正答：4（イ、エ）</strong><br>表現の自由（イ）と信教の自由（エ）は「精神的自由権」。生存権（ア）と勤労の権利（ウ）が社会権。"
+  },
+  {
+    id: 11, part: "A", partLabel: "Part A：暗記", topic: "経済基礎（景気対策）",
+    hint: "不況時＝世の中にお金を増やす（公共事業増＋減税＋金融緩和［利下げ・買いオペ］）。好況時（インフレ）はその逆！",
+    stem: "不況（デフレ）の際に、政府や日本銀行が景気を回復させるために実施する対策として、<u>誤っているもの</u>はどれか。",
+    extra: "",
+    options: [
+      "政府が公共事業を増やして有効需要を創出する。",
+      "政府が所得税などの減税を行い、家計の可処分所得を増やす。",
+      "日本銀行が政策金利を引き下げ、企業や家計がお金を借りやすくする。",
+      "日本銀行が市場へ国債を売却し（売りオペ）、市場の資金量を減少させる。"
+    ],
+    answer: 3,
+    explanation: "<strong>正答：4</strong><br>売りオペ（国債を売って市場からお金を回収する）は景気過熱・インフレを抑える「金融引き締め」。不況時は日銀が国債を買う<strong>「買いオペ」</strong>で市場へ資金を供給する。"
+  },
+  {
+    id: 12, part: "A", partLabel: "Part A：暗記", topic: "経済基礎（円安・円高の影響）",
+    hint: "円安（1ドル100円→150円）＝輸出に有利・輸入品が高騰・訪日外国人増。円高はその完全な逆！",
+    stem: "外国為替相場で「円高・ドル安」（例：1ドル150円から120円へ変化）が進行した場合の一般的な影響として、最も妥当なものはどれか。",
+    extra: "",
+    options: [
+      "日本から海外へ輸出する企業は、円換算の売上が増え有利になりやすい。",
+      "海外から輸入する原油や食料品などの国内価格は、低下しやすくなる。",
+      "日本人が海外旅行へ行く際、現地での費用が割高になりやすい。",
+      "訪日外国人観光客にとって、日本での買い物や宿泊が割安になる。"
+    ],
+    answer: 1,
+    explanation: "<strong>正答：2</strong><br><strong>円高＝円の価値が上がる</strong>ため、海外のものを安く買える（輸入物価低下・海外旅行が割安）。逆に輸出企業や訪日外国人には不利になる（1・3・4はすべて「円安」の影響）。"
+  },
+
+  // ========== PART B: 論理・数的の型（12問） ==========
+  {
+    id: 13, part: "B", partLabel: "Part B：論理・数的", topic: "対応関係①（人数引き算）",
+    hint: "BとDが異出身＝関東1・東北1を消費！残りの枠（A・C・E）が何人ずつか引き算する。",
+    stem: "A〜Eの5人がおり、関東出身が3人、東北出身が2人である。次のア・イが成り立つとき、<u>確実にいえるもの</u>はどれか。",
+    extra: `<div class="q-quote">ア：AとCは同じ出身地である。<br>イ：BとDは異なる出身地である。</div>`,
+    options: ["Bは関東出身である。", "AとCは東北出身である。", "Eは東北出身である。", "DとEは同じ出身地である。"],
+    answer: 2,
+    explanation: "<strong>正答：3（Eは東北出身）</strong><br>条件イよりB・Dで「関東1・東北1」を消費。残るA・C・Eは「関東2・東北1」。条件アよりA・Cは同出身なので、残り1人の東北には入れず<strong>A・C＝関東2、残るE＝東北</strong>が確定！"
+  },
+  {
+    id: 14, part: "B", partLabel: "Part B：論理・数的", topic: "対応関係②（消去法）",
+    hint: "確定条件（C＝緑）からスタートし、A → B → D の順に1つずつ埋める！",
+    stem: "A〜Dの4人が赤・青・黄・緑の4色の帽子を1つずつかぶっている。次の条件から判断して、Dがかぶっている帽子の色はどれか。",
+    extra: `<div class="q-quote">・Aは赤でも青でもない。<br>・Bは赤か黄である。<br>・Cは緑である。</div>`,
+    options: ["赤", "青", "黄", "緑"],
+    answer: 1,
+    explanation: "<strong>正答：2（青）</strong><br>①C＝緑が確定 → ②Aは赤・青以外かつ緑はCが取ったので<strong>A＝黄</strong>確定 → ③Bは赤か黄で黄はAなので<strong>B＝赤</strong>確定 → ④残る<strong>D＝青</strong>！"
+  },
+  {
+    id: 15, part: "B", partLabel: "Part B：論理・数的", topic: "順序関係①（不等号連結）",
+    hint: "下の「✏️メモ」を開いて「＞」で1列につなぎ、上から「1, 2, 3, 4, 5」と番号を振って確認！",
+    stem: "A〜Eの5人の身長はすべて異なる。次の条件から判断して、背が高い方から<u>3番目</u>の人はだれか。",
+    extra: `<div class="q-quote">・AはBより高く、Cより低い。<br>・DはEより高く、Bより低い。</div>`,
+    options: ["A", "B", "D", "C"],
+    answer: 1,
+    explanation: "<strong>正答：2（B）</strong><br>条件1：<code>C ＞ A ＞ B</code>、条件2：<code>B ＞ D ＞ E</code>。連結すると <strong>①C ＞ ②A ＞ ③B ＞ ④D ＞ ⑤E</strong>。番号を振れば3番目＝<strong>B</strong>と絶対にズレない！"
+  },
+  {
+    id: 16, part: "B", partLabel: "Part B：論理・数的", topic: "順序関係②（6人連結）",
+    hint: "「✏️メモ」に1着を左、6着を右として「＜」でつなぎ、最後に①〜⑥の番号を振る！",
+    stem: "A〜Fの6人がマラソンで同時にスタートし、全員異なる順位でゴールした。次の条件から判断して、<u>4着</u>の人はだれか。",
+    extra: `<div class="q-quote">・AはBより早く、Cより遅い。<br>・DはEより早いが、Fより遅い。<br>・FはAより遅く、Bより早い。<br>・BはDより早い。</div>`,
+    options: ["A", "F", "B", "D"],
+    answer: 2,
+    explanation: "<strong>正答：3（B）</strong><br>①<code>C ＜ A ＜ B</code> と ③<code>A ＜ F ＜ B</code> を合体 → <code>C ＜ A ＜ F ＜ B</code>。さらに ④<code>B ＜ D</code> と ②<code>D ＜ E</code> をつなぐと <strong>①C ＜ ②A ＜ ③F ＜ ④B ＜ ⑤D ＜ ⑥E</strong>。よって4着は<strong>B</strong>！"
+  },
+  {
+    id: 17, part: "B", partLabel: "Part B：論理・数的", topic: "集合・ベン図①（両方を求める）",
+    hint: "公式：少なくとも一方＝全体−どちらもなし。両方＝A＋B−少なくとも一方。",
+    stem: "50人の団体にアンケートをしたところ、犬が好きな人が28人、猫が好きな人が22人、犬も猫も好きではない人が8人いた。犬と猫の<u>両方が好きな人</u>は何人か。",
+    extra: "",
+    options: ["6人", "8人", "10人", "12人"],
+    answer: 1,
+    explanation: "<strong>正答：2（8人）</strong><br>少なくとも一方が好き＝<code>50 − 8 ＝ 42人</code>。両方好き＝<code>28 ＋ 22 − 42 ＝ 8人</code>。<br>検算：犬だけ20＋両方8＋猫だけ14＋どちらもなし8＝50人 OK！"
+  },
+  {
+    id: 18, part: "B", partLabel: "Part B：論理・数的", topic: "集合・ベン図②（どちらもなしを求める）",
+    hint: "公式：少なくとも一方＝A＋B−両方。どちらもなし＝全体−少なくとも一方。",
+    stem: "45人のクラスで、英語を受講している生徒が30人、数学を受講している生徒が24人、英語と数学の両方を受講している生徒が14人いる。英語も数学も<u>どちらも受講していない生徒</u>は何人か。",
+    extra: "",
+    options: ["3人", "5人", "7人", "9人"],
+    answer: 1,
+    explanation: "<strong>正答：2（5人）</strong><br>少なくとも一方を受講＝<code>30 ＋ 24 − 14 ＝ 40人</code>。どちらも受講していない＝<code>45 − 40 ＝ 5人</code>。<br>検算：英だけ16＋両方14＋数だけ10＋なし5＝45人 OK！"
+  },
+  {
+    id: 19, part: "B", partLabel: "Part B：論理・数的", topic: "平均・合計①（必要点）",
+    hint: "過不足法：3科目で各−2点（計−6点）不足 → 4科目目で目標82＋6＝88点！",
+    stem: "4科目の平均点が82点以上で合格となる試験を受けた。3科目目までの平均点が80点だったとき、合格するためには4科目目で最低何点必要か。",
+    extra: "",
+    options: ["84点", "86点", "88点", "90点"],
+    answer: 2,
+    explanation: "<strong>正答：3（88点）</strong><br>・合計法：<code>82×4 − 80×3 ＝ 328 − 240 ＝ 88点</code>。<br>・過不足法：3科目で目標82より各−2点（計−6点）なので、4科目目で <code>82 ＋ 6 ＝ 88点</code>。"
+  },
+  {
+    id: 20, part: "B", partLabel: "Part B：論理・数的", topic: "平均・合計②（加重平均）",
+    hint: "単純に(70+80)÷2=75にしてはいけない！人数をかけて合計点を出してから総人数20で割る。",
+    stem: "あるクラスは男子12人、女子8人の計20人である。テストの平均点は男子が70点、女子が80点だった。クラス全体の平均点は何点か。",
+    extra: "",
+    options: ["73点", "74点", "75点", "76点"],
+    answer: 1,
+    explanation: "<strong>正答：2（74点）</strong><br>男子合計＝<code>12×70＝840点</code>、女子合計＝<code>8×80＝640点</code>。全体合計＝<code>1,480点</code> → <code>1,480 ÷ 20 ＝ 74点</code>。"
+  },
+  {
+    id: 21, part: "B", partLabel: "Part B：論理・数的", topic: "割合・利益算①（利益を求める）",
+    hint: "小数かけ算：売価＝原価 × 1.4 × 0.9 ＝ 原価 × 1.26 → 利益は原価の26％！",
+    stem: "原価1,500円の商品に40％の利益を見込んで定価をつけたが、定価の10％引きで販売した。このときの利益はいくらか。",
+    extra: "",
+    options: ["300円", "360円", "390円", "450円"],
+    answer: 2,
+    explanation: "<strong>正答：3（390円）</strong><br>定価＝<code>1,500×1.4＝2,100円</code>、売価＝<code>2,100×0.9＝1,890円</code> → 利益＝<code>1,890 − 1,500 ＝ 390円</code>（1.4×0.9＝1.26 → 1,500×0.26＝390円）。"
+  },
+  {
+    id: 22, part: "B", partLabel: "Part B：論理・数的", topic: "割合・利益算②（定価を求める）",
+    hint: "公式：定価 × (1 − 割引率) ＝ 原価 × (1 ＋ 利益率)。0.75 × 定価 ＝ 3,000 × 1.2。",
+    stem: "原価3,000円の商品に、定価の25％引きで売っても原価の20％の利益が出るように定価をつけた。この商品の定価はいくらか。",
+    extra: "",
+    options: ["4,200円", "4,500円", "4,800円", "5,000円"],
+    answer: 2,
+    explanation: "<strong>正答：3（4,800円）</strong><br>売価＝<code>3,000×1.2＝3,600円</code>。これが定価の75％（3/4）なので、定価＝<code>3,600 ÷ 0.75 ＝ 3,600 × 4/3 ＝ 4,800円</code>。"
+  },
+  {
+    id: 23, part: "B", partLabel: "Part B：論理・数的", topic: "速さ・旅人算①（出会い算）",
+    hint: "反対方向（出会い算）＝「距離 ÷ 速さの和」。",
+    stem: "1周2,400mの池の周りを、Aは分速80m、Bは分速160mで、同じ地点から同時に反対方向へ出発した。2人が初めて出会うのは何分後か。",
+    extra: "",
+    options: ["8分後", "10分後", "12分後", "15分後"],
+    answer: 1,
+    explanation: "<strong>正答：2（10分後）</strong><br>反対方向は速さの和で割る：<code>2,400 ÷ (80 ＋ 160) ＝ 2,400 ÷ 240 ＝ 10分後</code>。"
+  },
+  {
+    id: 24, part: "B", partLabel: "Part B：論理・数的", topic: "速さ・旅人算②（追いつき算）",
+    hint: "同じ方向（追いつき算）＝「1周の距離 ÷ 速さの差」。",
+    stem: "1周1,500mのトラックを、Aは分速60m、Bは分速210mで、同じ地点から同時に<u>同じ方向</u>へ出発した。BがAに初めて1周差をつけて追いつくのは何分後か。",
+    extra: "",
+    options: ["8分後", "10分後", "12分後", "15分後"],
+    answer: 1,
+    explanation: "<strong>正答：2（10分後）</strong><br>同じ方向で1周差をつける（追いつき算）は<strong>速さの差</strong>で割る：<code>1,500 ÷ (210 − 60) ＝ 1,500 ÷ 150 ＝ 10分後</code>。"
+  },
+
+  // ========== PART C: 資料分析（6問） ==========
+  {
+    id: 25, part: "C", partLabel: "Part C：資料分析", topic: "単位当たり量①（倍算テク）",
+    hint: "割り算をせず、分母を100に揃えよう！（25→×4、50→×2、20→×5）",
+    stem: "下の表は、A〜Dの4社の従業員数と年間売上高を示したものである。従業員1人当たりの売上高が<u>最も高い会社</u>はどれか。",
+    extra: `<div class="table-scroll"><table class="q-table">
+      <thead><tr><th>社名</th><th>従業員(人)</th><th>売上高(万円)</th></tr></thead>
+      <tbody>
+        <tr><td>A社</td><td>25</td><td>14,000</td></tr>
+        <tr><td>B社</td><td>50</td><td>29,000</td></tr>
+        <tr><td>C社</td><td>20</td><td>10,800</td></tr>
+        <tr><td>D社</td><td>40</td><td>22,800</td></tr>
+      </tbody>
+    </table></div>`,
+    options: ["A社", "B社", "C社", "D社"],
+    answer: 1,
+    explanation: "<strong>正答：2（B社）</strong><br><strong>分母100揃え倍算：</strong><br>・A社(×4)：56,000÷100＝560万<br>・B社(×2)：<strong>58,000÷100＝580万（最大）</strong><br>・C社(×5)：54,000÷100＝540万<br>・D社：22,800÷40＝570万"
+  },
+  {
+    id: 26, part: "C", partLabel: "Part C：資料分析", topic: "単位当たり量②（2番目）",
+    hint: "設問は「2番目に多い」地区！分母を1,000に揃えて並べる（200→×5、250→×4、500→×2）。",
+    stem: "下の表は、ア〜エの4地区における作付面積と収穫量である。1ha当たりの収穫量が<u>2番目に多い地区</u>はどれか。",
+    extra: `<div class="table-scroll"><table class="q-table">
+      <thead><tr><th>地区</th><th>面積 (ha)</th><th>収穫量 (t)</th></tr></thead>
+      <tbody>
+        <tr><td>ア地区</td><td>200</td><td>1,040</td></tr>
+        <tr><td>イ地区</td><td>250</td><td>1,350</td></tr>
+        <tr><td>ウ地区</td><td>500</td><td>2,800</td></tr>
+        <tr><td>エ地区</td><td>400</td><td>2,040</td></tr>
+      </tbody>
+    </table></div>`,
+    options: ["ア地区", "イ地区", "ウ地区", "エ地区"],
+    answer: 1,
+    explanation: "<strong>正答：2（イ地区）</strong><br>・ア(×5)：5,200÷1,000＝5.20t<br>・イ(×4)：<strong>5,400÷1,000＝5.40t（2番目！）</strong><br>・ウ(×2)：5,600÷1,000＝5.60t（1番目）<br>・エ(÷4)：5.10t"
+  },
+  {
+    id: 27, part: "C", partLabel: "Part C：資料分析", topic: "増減率の連続変化①",
+    hint: "鉄則：最初の年を「100」と置いて小数をかける！100 × 1.1 × 0.9 ＝ ？",
+    stem: "ある施設の来館者数は、令和5年度は令和4年度より10％増加し、令和6年度は令和5年度より10％減少した。令和6年度の来館者数は、令和4年度と比べてどう変化したか。",
+    extra: "",
+    options: ["増減なし（同じ）", "1％減少した", "1％増加した", "2％減少した"],
+    answer: 1,
+    explanation: "<strong>正答：2（1％減少した）</strong><br>R4＝100とすると、R5＝110、R6＝110×0.9＝<strong>99</strong>。よってR4比で<strong>1％減少</strong>！（+10%と-10%は相殺されない！）"
+  },
+  {
+    id: 28, part: "C", partLabel: "Part C：資料分析", topic: "増減率の連続変化②",
+    hint: "R4を100と置いて 100 × 1.25 × 0.80 を計算するだけ！",
+    stem: "ある商品の出荷量は、令和5年度に前年比25％増加した後、令和6年度は前年比20％減少した。令和6年度の出荷量は令和4年度と比べてどうなったか。",
+    extra: "",
+    options: ["増減なし（同じ）", "5％増加した", "5％減少した", "4％増加した"],
+    answer: 0,
+    explanation: "<strong>正答：1（増減なし）</strong><br>R4＝100とすると、R5＝125、R6＝125×0.8＝<strong>100</strong>！見事に元と同じになる（25−20＝5％増にするワナを回避！）。"
+  },
+  {
+    id: 29, part: "C", partLabel: "Part C：資料分析", topic: "割合判定①（6割「超」境界注意）",
+    hint: "割り算禁止！耕地面積×0.6と比較し、「超えている（＞）」はちょうど60％を含まない！「✏️メモ」→透過で表の横に○×を書こう。",
+    stem: "下の表は5市町村の耕地面積と集積面積である。集積率（集積面積÷耕地面積）が<u>60％を超えている</u>市町村はいくつあるか。",
+    extra: `<div class="table-scroll"><table class="q-table">
+      <thead><tr><th>市町村</th><th>耕地 (ha)</th><th>集積 (ha)</th></tr></thead>
+      <tbody>
+        <tr><td>甲町</td><td>500</td><td>310</td></tr>
+        <tr><td>乙町</td><td>800</td><td>470</td></tr>
+        <tr><td>丙村</td><td>400</td><td>240</td></tr>
+        <tr><td>丁市</td><td>1,000</td><td>620</td></tr>
+        <tr><td>戊市</td><td>700</td><td>410</td></tr>
+      </tbody>
+    </table></div>`,
+    options: ["1つ", "2つ", "3つ", "4つ"],
+    answer: 1,
+    explanation: "<strong>正答：2（2つ：甲町・丁市）</strong><br>・甲：500×0.6＝300 ＜ 310（○）<br>・乙：800×0.6＝480 ＞ 470（×）<br>・丙：400×0.6＝240 ＝ 240（ちょうど60％なので「超えている」は<strong>×</strong>！）<br>・丁：1,000×0.6＝600 ＜ 620（○）<br>・戊：700×0.6＝420 ＞ 410（×）"
+  },
+  {
+    id: 30, part: "C", partLabel: "Part C：資料分析", topic: "割合判定②（7割「以上」）",
+    hint: "対象者×0.7と比較！「以上（≧）」はちょうど70％を含む！",
+    stem: "下の表は5地区のアンケート配布数と回収数である。回収率が<u>70％以上</u>の地区はいくつあるか。",
+    extra: `<div class="table-scroll"><table class="q-table">
+      <thead><tr><th>地区</th><th>配布 (件)</th><th>回収 (件)</th></tr></thead>
+      <tbody>
+        <tr><td>A地区</td><td>200</td><td>145</td></tr>
+        <tr><td>B地区</td><td>300</td><td>205</td></tr>
+        <tr><td>C地区</td><td>400</td><td>280</td></tr>
+        <tr><td>D地区</td><td>500</td><td>360</td></tr>
+        <tr><td>E地区</td><td>600</td><td>410</td></tr>
+      </tbody>
+    </table></div>`,
+    options: ["2地区", "3地区", "4地区", "5地区"],
+    answer: 1,
+    explanation: "<strong>正答：2（3地区：A・C・D）</strong><br>・A：200×0.7＝140 ≦ 145（○）<br>・B：300×0.7＝210 ＞ 205（×）<br>・C：400×0.7＝280 ＝ 280（「以上」なので<strong>○</strong>！）<br>・D：500×0.7＝350 ≦ 360（○）<br>・E：600×0.7＝420 ＞ 410（×）"
+  },
+
+  // ========== PART D: 文章・英語の頻出ワナ（8問） ==========
+  {
+    id: 31, part: "D", partLabel: "Part D：文章・英語", topic: "四字熟語①（誤字発見）",
+    hint: "「危機一髪」「単刀直入」「以心伝心」「絶体絶命」の漢字を1文字ずつチェック！",
+    stem: "次の四字熟語のうち、漢字表記が<u>誤っているもの</u>はどれか。",
+    extra: "",
+    options: [
+      "以心伝心（言葉に出さなくても心と心で通じ合うこと）",
+      "単刀直入（前置きを省いてすぐ本題に入ること）",
+      "危機一発（きわめて危険な状態に直面すること）",
+      "温故知新（古いことを研究して新しい知見を得ること）"
+    ],
+    answer: 2,
+    explanation: "<strong>正答：3</strong><br>正しくは「危機一<strong>髪</strong>（ききいっぱつ）」（髪の毛1本分のわずかな差で危険を免れることから）。「発」にするのが超頻出の誤字！"
+  },
+  {
+    id: 32, part: "D", partLabel: "Part D：文章・英語", topic: "四字熟語②（誤字発見）",
+    hint: "「絶対」ではなく「絶体」、「千歳」ではなく「千載」、「自給」ではなく「自給自足」。",
+    stem: "次の四字熟語のうち、漢字表記が<u>正しいもの</u>はどれか。",
+    extra: "",
+    options: ["絶対絶命", "千歳一遇", "試行錯語", "公明正大"],
+    answer: 3,
+    explanation: "<strong>正答：4（公明正大）</strong><br>1×「絶<strong>体</strong>絶命」、2×「千<strong>載</strong>一遇」、3×「試行錯<strong>誤</strong>」。"
+  },
+  {
+    id: 33, part: "D", partLabel: "Part D：文章・英語", topic: "行政・ビジネスカタカナ語①",
+    hint: "インセンティブ＝やる気を引き出す動機付け・報奨。ボトルネック＝滞りの原因箇所。",
+    stem: "次のカタカナ語と意味の組合せとして、<u>正しいもの</u>はどれか。",
+    extra: "",
+    options: [
+      "インセンティブ ―― 行動や努力を促すための動機付け・報奨",
+      "ボトルネック ―― 業務の中で最も効率よく進んでいる部分",
+      "アジェンダ ―― 会議の終了後に作成する会計報告書",
+      "エビデンス ―― 担当者の個人的な感想や推測"
+    ],
+    answer: 0,
+    explanation: "<strong>正答：1（インセンティブ）</strong><br>・2×：ボトルネックは流れを阻害する「障害箇所」。<br>・3×：アジェンダは「議題・行動計画」。<br>・4×：エビデンスは「客観的な根拠・証拠データ」。"
+  },
+  {
+    id: 34, part: "D", partLabel: "Part D：文章・英語", topic: "行政・ビジネスカタカナ語②",
+    hint: "コンセンサス＝合意、ステークホルダー＝利害関係者、プライオリティ＝優先順位、スキーム＝枠組み。",
+    stem: "「事業や制度を推進する際の全体的な枠組み・仕組み・計画案」を指すカタカナ語として、最も適切なものはどれか。",
+    extra: "",
+    options: ["コンセンサス", "プライオリティ", "スキーム", "リテラシー"],
+    answer: 2,
+    explanation: "<strong>正答：3（スキーム）</strong><br>コンセンサス＝合意、プライオリティ＝優先順位、リテラシー＝情報を適切に理解・活用する能力。"
+  },
+  {
+    id: 35, part: "D", partLabel: "Part D：文章・英語", topic: "曖昧な修飾語①（係り受け）",
+    hint: "「修飾語が、後ろの2つの言葉（名詞Aと名詞B／動詞Aと動詞B）のどちらにも意味が通ってしまう文」を探す！",
+    stem: "次のうち、修飾語の係り受けが曖昧で<u>二通りに解釈できてしまう文</u>はどれか。",
+    extra: "",
+    options: [
+      "来月の会議は、自治会館の3階で開催される予定です。",
+      "駅前で、赤い傘を差した背の高い男性を見かけた。",
+      "昨日、熱心に指導してくれた先生の息子に偶然会った。",
+      "申請書類は、黒のボールペンで丁寧に記入してください。"
+    ],
+    answer: 2,
+    explanation: "<strong>正答：3</strong><br>「熱心に指導してくれた」が「先生」に係るのか、「（先生の）息子」に係るのか二通りに解釈できてしまう！2の「赤い傘を差した」は「男性」にしか係らないため一意。"
+  },
+  {
+    id: 36, part: "D", partLabel: "Part D：文章・英語", topic: "曖昧な修飾語②（係り受け）",
+    hint: "「〜しながら／〜な」が後ろの2つの動作・名詞のどちらにも係る文を探そう！",
+    stem: "次のうち、修飾語の係り受けが曖昧で<u>二通りに解釈できてしまう文</u>はどれか。",
+    extra: "",
+    options: [
+      "早朝の静かな公園を、犬を連れて散歩した。",
+      "彼は、笑顔で手を振っている友人に近づいた。",
+      "この事業は、令和7年度から新しい制度へ移行した。",
+      "担当者は、来週の金曜日までに報告書をまとめる。"
+    ],
+    answer: 1,
+    explanation: "<strong>正答：2</strong><br>「笑顔で」が「手を振っている（友人）」に係るのか、「近づいた（彼）」に係るのかが曖昧！（1・3・4は一意に解釈できる）"
+  },
+  {
+    id: 37, part: "D", partLabel: "Part D：文章・英語", topic: "英語前置詞①（at / on / in：時間）",
+    hint: "時刻（点）＝at、曜日・特定の日＝on、月・年・季節＝in。",
+    stem: "次の英文の空欄（ ア ）・（ イ ）に入る前置詞の組合せとして、正しいものはどれか。",
+    extra: `<div class="q-quote">The meeting will start （ ア ） 10:00 a.m. （ イ ） Monday.</div>`,
+    options: ["ア：at　　イ：on", "ア：in　　イ：on", "ア：at　　イ：in", "ア：on　　イ：at"],
+    answer: 0,
+    explanation: "<strong>正答：1（at / on）</strong><br>時刻（10:00 a.m.）は点の <strong>at</strong>、曜日（Monday）は特定の日なので <strong>on</strong>。"
+  },
+  {
+    id: 38, part: "D", partLabel: "Part D：文章・英語", topic: "英語前置詞②（at / on / in：場所・月）",
+    hint: "駅・交差点などの地点＝at、月・都市・国＝in。",
+    stem: "次の英文の空欄（ ア ）・（ イ ）に入る前置詞の組合せとして、正しいものはどれか。",
+    extra: `<div class="q-quote">Let's meet （ ア ） Fukushima Station. I moved to this city （ イ ） April.</div>`,
+    options: ["ア：in　　イ：on", "ア：at　　イ：in", "ア：on　　イ：at", "ア：at　　イ：on"],
+    answer: 1,
+    explanation: "<strong>正答：2（at / in）</strong><br>駅（待ち合わせ地点）は <strong>at</strong> Fukushima Station、月（April）は広い期間なので <strong>in</strong> April。"
+  }
+];
+
+const Q_BY_ID = Object.fromEntries(DRILL_QUESTIONS.map(q => [q.id, q]));
+
+// ===== Persistent Store =====
+function todayKey() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+}
+
+function defaultStore() {
+  return {
+    mastered: {},     // { [id]: true }
+    wrongStock: {},   // { [id]: true }
+    starred: {},      // { [id]: true }
+    todayDate: todayKey(),
+    todayCount: 0,
+    prefs: { studyMode: "instant", shuffle: false },
+    session: null     // { title, partKey, studyMode, qIds, idx, answers, sec, streak, savedAt }
+  };
+}
+
+let store = loadStore();
+function loadStore() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return defaultStore();
+    const parsed = JSON.parse(raw);
+    const merged = Object.assign(defaultStore(), parsed);
+    if (merged.todayDate !== todayKey()) {
+      merged.todayDate = todayKey();
+      merged.todayCount = 0;
+    }
+    return merged;
+  } catch (e) {
+    return defaultStore();
+  }
+}
+
+function saveStore() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
+  } catch (e) {
+    // Private mode or storage quota fallback
+  }
+}
+
+// ===== Active Session State =====
+let session = null;
+let timer = null;
+let reviewFilter = "all";
+let toastTimer = null;
+
+// ===== Scratchpad State (per-question strokes in current run) =====
+const memoStrokesByQ = {}; // { [qId]: [ { tool, color, width, pts:[{x,y}] } ] }
+let memoOpen = false;
+let memoOverlay = false;
+let memoTool = "black"; // 'black' | 'red' | 'eraser'
+let drawing = false;
+let curStroke = null;
+
+// ===== DOM =====
+const $ = id => document.getElementById(id);
+const homeScreen = $("homeScreen");
+const drillScreen = $("drillScreen");
+const resultScreen = $("resultScreen");
+const hdrHome = $("hdrHome");
+const hdrDrill = $("hdrDrill");
+const topProgTrack = $("topProgTrack");
+const topProgFill = $("topProgFill");
+const bottomBar = $("bottomBar");
+const memoPanel = $("memoPanel");
+const memoCanvas = $("memoCanvas");
+const memoCanvasWrap = $("memoCanvasWrap");
+const ctx = memoCanvas.getContext("2d");
+
+function showToast(msg) {
+  const el = $("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+}
+
+function fmtTime(s) {
+  return `${String(Math.floor(s/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;
+}
+
+function shuffleArr(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+// ===== Home Screen Rendering =====
+function getRevengeIds() {
+  const ids = new Set([
+    ...Object.keys(store.wrongStock).map(Number),
+    ...Object.keys(store.starred).map(Number)
+  ]);
+  return DRILL_QUESTIONS.map(q => q.id).filter(id => ids.has(id));
+}
+
+function renderHome() {
+  closeMemo();
+  clearInterval(timer);
+  document.body.classList.remove("in-drill");
+  homeScreen.classList.remove("hidden");
+  drillScreen.classList.add("hidden");
+  resultScreen.classList.add("hidden");
+  hdrHome.classList.remove("hidden");
+  hdrDrill.classList.add("hidden");
+  topProgTrack.classList.add("hidden");
+  bottomBar.classList.add("hidden");
+
+  // Mastery hero
+  const masteredCnt = Object.keys(store.mastered).length;
+  const pct = Math.round((masteredCnt / DRILL_QUESTIONS.length) * 100);
+  $("heroMastered").textContent = masteredCnt;
+  $("heroPct").textContent = pct;
+  $("heroBarFill").style.width = pct + "%";
+  $("heroToday").textContent = `今日 ${store.todayCount}問`;
+
+  // Resume card
+  if (store.session && store.session.qIds && store.session.qIds.length > 0) {
+    const s = store.session;
+    const ansCnt = Object.keys(s.answers || {}).length;
+    $("resumeCard").classList.remove("hidden");
+    $("resumeMeta").textContent = `${s.title}｜${s.idx + 1} / ${s.qIds.length}問目（解答済 ${ansCnt}問）`;
+    $("resumeTime").textContent = s.savedAt || "";
+  } else {
+    $("resumeCard").classList.add("hidden");
+  }
+
+  // Revenge card
+  const wrongCnt = Object.keys(store.wrongStock).length;
+  const starCnt = Object.keys(store.starred).length;
+  const revIds = getRevengeIds();
+  if (revIds.length > 0) {
+    $("revengeCard").classList.remove("hidden");
+    $("revengeEmpty").classList.add("hidden");
+    $("revengeCount").textContent = `${revIds.length}問`;
+    $("revengeSub").textContent = `❌ 間違い ${wrongCnt}問 ／ ★ 苦手マーク ${starCnt}問（タップで即スタート）`;
+  } else {
+    $("revengeCard").classList.add("hidden");
+    $("revengeEmpty").classList.remove("hidden");
+  }
+
+  // Prefs
+  document.querySelectorAll(".seg-btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.mode === store.prefs.studyMode);
+  });
+  $("shuffleToggle").checked = !!store.prefs.shuffle;
+
+  // Part list
+  const listEl = $("partList");
+  listEl.innerHTML = "";
+  PARTS_META.forEach(pm => {
+    const qs = pm.key === "ALL" ? DRILL_QUESTIONS : DRILL_QUESTIONS.filter(q => q.part === pm.key);
+    const mCnt = qs.filter(q => store.mastered[q.id]).length;
+    const pPct = Math.round((mCnt / qs.length) * 100);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "part-item";
+    btn.innerHTML = `
+      <div class="part-top">
+        <span class="part-name">${pm.title}</span>
+        <span class="part-badge">${pm.badge}</span>
+      </div>
+      <div class="part-desc">${pm.desc}</div>
+      <div class="part-prog-row">
+        <div class="part-bar"><div class="part-bar-fill" style="width:${pPct}%"></div></div>
+        <span class="part-prog-txt">${mCnt}/${qs.length} 習得</span>
+      </div>
+    `;
+    btn.onclick = () => launchPart(pm.key, pm.title);
+    listEl.appendChild(btn);
+  });
+
+  window.scrollTo({ top: 0 });
+}
+
+// ===== Session Start / Resume =====
+function launchPart(partKey, title) {
+  let qs = partKey === "ALL" ? DRILL_QUESTIONS : DRILL_QUESTIONS.filter(q => q.part === partKey);
+  let qIds = qs.map(q => q.id);
+  if (store.prefs.shuffle) qIds = shuffleArr(qIds);
+  startSession({
+    title,
+    partKey,
+    studyMode: store.prefs.studyMode,
+    qIds,
+    idx: 0,
+    answers: {},
+    sec: 0,
+    streak: 0
+  });
+}
+
+function launchRevenge() {
+  let qIds = getRevengeIds();
+  if (qIds.length === 0) return;
+  if (store.prefs.shuffle) qIds = shuffleArr(qIds);
+  startSession({
+    title: "🔥 間違い・苦手 集中リベンジ",
+    partKey: "REVENGE",
+    studyMode: store.prefs.studyMode,
+    qIds,
+    idx: 0,
+    answers: {},
+    sec: 0,
+    streak: 0
+  });
+}
+
+function persistSession() {
+  if (!session) return;
+  const now = new Date();
+  session.savedAt = `${now.getMonth()+1}/${now.getDate()} ${String(now.getHours()).padStart(2,"0")}:${String(now.getMinutes()).padStart(2,"0")}`;
+  store.session = session;
+  saveStore();
+}
+
+function startSession(sessObj) {
+  session = sessObj;
+  persistSession();
+
+  document.body.classList.add("in-drill");
+  homeScreen.classList.add("hidden");
+  resultScreen.classList.add("hidden");
+  drillScreen.classList.remove("hidden");
+  hdrHome.classList.add("hidden");
+  hdrDrill.classList.remove("hidden");
+  topProgTrack.classList.remove("hidden");
+  bottomBar.classList.remove("hidden");
+
+  clearInterval(timer);
+  $("hdrTimer").textContent = fmtTime(session.sec);
+  timer = setInterval(() => {
+    session.sec++;
+    $("hdrTimer").textContent = fmtTime(session.sec);
+    if (session.sec % 10 === 0) persistSession();
+  }, 1000);
+
+  renderQuestion();
+  window.scrollTo({ top: 0 });
+}
+
+// ===== Drill Question Rendering =====
+function currentQ() {
+  return Q_BY_ID[session.qIds[session.idx]];
+}
+
+function renderQuestion() {
+  const q = currentQ();
+  const total = session.qIds.length;
+  const ansCnt = Object.keys(session.answers).length;
+
+  $("hdrProg").textContent = `${session.idx + 1} / ${total}`;
+  topProgFill.style.width = `${Math.round(((session.idx + 1) / total) * 100)}%`;
+
+  // Streak badge
+  if (session.streak >= 2) {
+    $("streakPill").textContent = `🔥${session.streak}`;
+    $("streakPill").classList.remove("hidden");
+  } else {
+    $("streakPill").classList.add("hidden");
+  }
+
+  $("qPart").textContent = q.partLabel;
+  $("qTopic").textContent = q.topic;
+  $("qWrongTag").classList.toggle("hidden", !store.wrongStock[q.id]);
+
+  // Star button
+  const isStar = !!store.starred[q.id];
+  $("starBtn").classList.toggle("starred", isStar);
+  $("starBtn").textContent = isStar ? "★ 苦手済" : "☆ 苦手";
+
+  // Hint
+  $("hintBox").classList.add("hidden");
+  $("hintBox").innerHTML = `<strong>💡 解法の型：</strong>${q.hint}`;
+  $("hintBtn").classList.remove("active");
+
+  // Stem & Extra
+  $("qStem").innerHTML = q.stem;
+  $("qExtra").innerHTML = q.extra || "";
+
+  // Memo dot indicator
+  const hasMemo = (memoStrokesByQ[q.id] && memoStrokesByQ[q.id].length > 0);
+  $("memoBtn").classList.toggle("has-memo", !!hasMemo);
+  if (memoOpen) redrawMemo();
+
+  // Options
+  const ua = session.answers[q.id];
+  const locked = (session.studyMode === "instant" && ua !== undefined);
+
+  const optsWrap = $("optionsList");
+  optsWrap.innerHTML = "";
+  q.options.forEach((opt, i) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "opt-item";
+    if (locked) {
+      btn.disabled = true;
+      if (i === q.answer) btn.classList.add("correct-ans");
+      else if (i === ua) btn.classList.add("wrong-ans");
+    } else if (ua === i) {
+      btn.classList.add("selected");
+    }
+    btn.innerHTML = `<span class="opt-num">${i + 1}</span><span>${opt}</span>`;
+    btn.onclick = () => selectOption(i);
+    optsWrap.appendChild(btn);
+  });
+
+  // Feedback
+  const fb = $("instantFb");
+  if (locked) {
+    const isOk = (ua === q.answer);
+    fb.className = "instant-fb " + (isOk ? "ok" : "ng");
+    const badgeHtml = isOk
+      ? (session._justGraduated === q.id ? `<span class="fb-badge" style="color:var(--success)">✨ リベンジ達成</span>` : "")
+      : `<span class="fb-badge" style="color:var(--danger)">間違いストック済</span>`;
+    fb.innerHTML = `
+      <div class="fb-head">
+        <span>${isOk ? "⭕ 正解！" : "❌ 不正解（正答：選択肢 " + (q.answer + 1) + "）"}</span>
+        ${badgeHtml}
+      </div>
+      <div>${q.explanation}</div>
+    `;
+    fb.classList.remove("hidden");
+  } else {
+    fb.classList.add("hidden");
+  }
+
+  // Bottom nav buttons
+  $("prevBtn").disabled = (session.idx === 0);
+  const isLast = (session.idx === total - 1);
+  $("nextBtn").classList.toggle("hidden", isLast);
+  $("finishBtn").classList.toggle("hidden", !isLast);
+  $("nextBtn").classList.toggle("pulse", locked && !isLast);
+  $("finishBtn").classList.toggle("pulse", locked && isLast);
+}
+
+function selectOption(optIdx) {
+  const q = currentQ();
+  const alreadyAnswered = (session.answers[q.id] !== undefined);
+  session.answers[q.id] = optIdx;
+  const isOk = (optIdx === q.answer);
+
+  if (!alreadyAnswered) {
+    if (store.todayDate !== todayKey()) {
+      store.todayDate = todayKey();
+      store.todayCount = 0;
+    }
+    store.todayCount++;
+  }
+
+  if (session.studyMode === "instant") {
+    session._justGraduated = null;
+    if (isOk) {
+      session.streak = (session.streak || 0) + 1;
+      store.mastered[q.id] = true;
+      if (store.wrongStock[q.id]) {
+        delete store.wrongStock[q.id];
+        session._justGraduated = q.id;
+        showToast("✨ リベンジ達成！間違いストック解除");
+      }
+    } else {
+      session.streak = 0;
+      store.wrongStock[q.id] = true;
+      delete store.mastered[q.id];
+    }
+  }
+
+  persistSession();
+  renderQuestion();
+
+  // Smoothly scroll feedback into view if needed on smaller viewport
+  if (session.studyMode === "instant") {
+    setTimeout(() => {
+      const fb = $("instantFb");
+      if (!fb.classList.contains("hidden")) {
+        fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    }, 60);
+  }
+}
+
+// ===== Finish & Result =====
+function showResult() {
+  closeMemo();
+  clearInterval(timer);
+
+  // If test mode, update mastery & wrongStock now
+  if (session.studyMode === "test") {
+    session.qIds.forEach(id => {
+      const q = Q_BY_ID[id];
+      const ua = session.answers[id];
+      if (ua === q.answer) {
+        store.mastered[id] = true;
+        delete store.wrongStock[id];
+      } else {
+        store.wrongStock[id] = true;
+        delete store.mastered[id];
+      }
+    });
+  }
+
+  // Clear active unfinished session since it's completed
+  const finished = session;
+  store.session = null;
+  saveStore();
+
+  document.body.classList.remove("in-drill");
+  drillScreen.classList.add("hidden");
+  hdrDrill.classList.add("hidden");
+  topProgTrack.classList.add("hidden");
+  bottomBar.classList.add("hidden");
+  hdrHome.classList.remove("hidden");
+  resultScreen.classList.remove("hidden");
+
+  const qs = finished.qIds.map(id => Q_BY_ID[id]);
+  let ok = 0;
+  qs.forEach(q => { if (finished.answers[q.id] === q.answer) ok++; });
+  const pct = Math.round((ok / qs.length) * 100);
+  const avg = Math.max(1, Math.round(finished.sec / qs.length));
+
+  $("resPartTitle").textContent = finished.title;
+  $("scoreBig").textContent = `${ok} / ${qs.length} 問（${pct}%）`;
+  $("scoreSub").textContent = `所要時間 ${fmtTime(finished.sec)} ・ 1問平均 ${avg}秒`;
+
+  const wrongIds = qs.filter(q => finished.answers[q.id] !== q.answer).map(q => q.id);
+  const rwBtn = $("retryWrongBtn");
+  rwBtn.classList.toggle("hidden", wrongIds.length === 0);
+  if (wrongIds.length > 0) {
+    rwBtn.textContent = `🔥 間違えた ${wrongIds.length} 問だけ即リベンジ`;
+    rwBtn.onclick = () => startSession({
+      title: "🔥 間違えた問題リベンジ",
+      partKey: "REVENGE",
+      studyMode: "instant",
+      qIds: store.prefs.shuffle ? shuffleArr(wrongIds) : wrongIds,
+      idx: 0,
+      answers: {},
+      sec: 0,
+      streak: 0
+    });
+  }
+
+  $("retrySameBtn").onclick = () => startSession({
+    title: finished.title,
+    partKey: finished.partKey,
+    studyMode: finished.studyMode,
+    qIds: store.prefs.shuffle ? shuffleArr(finished.qIds) : finished.qIds.slice(),
+    idx: 0,
+    answers: {},
+    sec: 0,
+    streak: 0
+  });
+
+  reviewFilter = "all";
+  renderReviewList(finished);
+  window.scrollTo({ top: 0 });
+}
+
+function renderReviewList(finished) {
+  document.querySelectorAll("#reviewFilterTabs .f-tab").forEach(t => {
+    t.classList.toggle("active", t.dataset.filter === reviewFilter);
+    t.onclick = () => { reviewFilter = t.dataset.filter; renderReviewList(finished); };
+  });
+
+  const list = $("reviewList");
+  list.innerHTML = "";
+  const qs = finished.qIds.map(id => Q_BY_ID[id]).filter(q => {
+    if (reviewFilter === "wrong") return finished.answers[q.id] !== q.answer;
+    if (reviewFilter === "starred") return !!store.starred[q.id];
+    return true;
+  });
+
+  if (qs.length === 0) {
+    list.innerHTML = `<div class="card" style="text-align:center; color:var(--muted);">該当する問題はありません ✨</div>`;
+    return;
+  }
+
+  qs.forEach(q => {
+    const ua = finished.answers[q.id];
+    const isOk = ua === q.answer;
+    const isStar = !!store.starred[q.id];
+    const div = document.createElement("div");
+    div.className = "review-item " + (isOk ? "ok" : "ng");
+    div.innerHTML = `
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:6px;">
+        <div class="q-tags">
+          <span class="tag-part">${q.partLabel}</span>
+          <span class="tag-topic">${q.topic}</span>
+        </div>
+        <button class="star-btn ${isStar ? "starred" : ""}" type="button">${isStar ? "★ 苦手済" : "☆ 苦手"}</button>
+      </div>
+      <div style="font-size:0.84rem; font-weight:800; color:${isOk ? "var(--success)" : "var(--danger)"}; margin-bottom:6px;">
+        ${isOk ? "⭕ 正解" : "❌ 不正解"}（あなた：${ua === undefined ? "未解答" : "選択肢" + (ua + 1)} ／ 正答：${q.answer + 1}）
+      </div>
+      <div style="font-weight:700; font-size:0.93rem; margin-bottom:6px;">${q.stem}</div>
+      ${q.extra || ""}
+      <div class="exp-box">${q.explanation}</div>
+    `;
+    const sBtn = div.querySelector(".star-btn");
+    sBtn.onclick = () => {
+      if (store.starred[q.id]) delete store.starred[q.id];
+      else store.starred[q.id] = true;
+      saveStore();
+      renderReviewList(finished);
+    };
+    list.appendChild(div);
+  });
+}
+
+// ===== Problem Jump Map Sheet =====
+function openMapSheet() {
+  const grid = $("mapGrid");
+  grid.innerHTML = "";
+  session.qIds.forEach((id, i) => {
+    const q = Q_BY_ID[id];
+    const ua = session.answers[id];
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "map-dot" + (i === session.idx ? " cur" : "");
+    if (ua !== undefined) {
+      if (session.studyMode === "instant") b.classList.add(ua === q.answer ? "ok" : "ng");
+      else b.classList.add("ans");
+    }
+    if (store.starred[id]) b.classList.add("starred");
+    b.textContent = i + 1;
+    b.onclick = () => {
+      session.idx = i;
+      persistSession();
+      $("mapSheet").classList.add("hidden");
+      renderQuestion();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+    grid.appendChild(b);
+  });
+  $("mapSheet").classList.remove("hidden");
+}
+
+// ===== Finger Scratchpad (Pointer Events + Retina DPR) =====
+function resizeMemoCanvas() {
+  const rect = memoCanvasWrap.getBoundingClientRect();
+  if (!rect.width || !rect.height) return;
+  const dpr = Math.min(window.devicePixelRatio || 1, 3);
+  memoCanvas.width = Math.round(rect.width * dpr);
+  memoCanvas.height = Math.round(rect.height * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  redrawMemo();
+}
+
+function redrawMemo() {
+  const rect = memoCanvasWrap.getBoundingClientRect();
+  ctx.clearRect(0, 0, rect.width, rect.height);
+  if (!session) return;
+  const qId = currentQ().id;
+  const strokes = memoStrokesByQ[qId] || [];
+  $("memoWatermark").style.opacity = strokes.length > 0 ? "0" : "1";
+
+  strokes.forEach(s => {
+    if (s.pts.length === 0) return;
+    ctx.save();
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    if (s.tool === "eraser") {
+      ctx.globalCompositeOperation = "destination-out";
+      ctx.lineWidth = 22;
+      ctx.strokeStyle = "rgba(0,0,0,1)";
+    } else {
+      ctx.globalCompositeOperation = "source-over";
+      ctx.lineWidth = s.width;
+      ctx.strokeStyle = s.color;
+    }
+    ctx.beginPath();
+    ctx.moveTo(s.pts[0].x, s.pts[0].y);
+    if (s.pts.length === 1) {
+      ctx.lineTo(s.pts[0].x + 0.1, s.pts[0].y + 0.1);
+    } else {
+      for (let i = 1; i < s.pts.length - 1; i++) {
+        const mx = (s.pts[i].x + s.pts[i + 1].x) / 2;
+        const my = (s.pts[i].y + s.pts[i + 1].y) / 2;
+        ctx.quadraticCurveTo(s.pts[i].x, s.pts[i].y, mx, my);
+      }
+      const last = s.pts[s.pts.length - 1];
+      ctx.lineTo(last.x, last.y);
+    }
+    ctx.stroke();
+    ctx.restore();
+  });
+}
+
+function openMemo() {
+  memoOpen = true;
+  memoPanel.classList.remove("hidden");
+  memoPanel.classList.toggle("overlay-mode", memoOverlay);
+  document.body.classList.toggle("memo-dock-open", !memoOverlay);
+  $("memoBtn").classList.add("active");
+  $("memoModeBtn").textContent = memoOverlay ? "下部へ" : "透過";
+  requestAnimationFrame(resizeMemoCanvas);
+}
+
+function closeMemo() {
+  memoOpen = false;
+  memoPanel.classList.add("hidden");
+  document.body.classList.remove("memo-dock-open");
+  $("memoBtn").classList.remove("active");
+  if (session) {
+    const qId = currentQ().id;
+    $("memoBtn").classList.toggle("has-memo", !!(memoStrokesByQ[qId] && memoStrokesByQ[qId].length));
+  }
+}
+
+function setMemoTool(t) {
+  memoTool = t;
+  $("penBlackBtn").classList.toggle("active", t === "black");
+  $("penRedBtn").classList.toggle("active", t === "red");
+  $("eraserBtn").classList.toggle("active", t === "eraser");
+}
+
+function getCanvasPos(e) {
+  const rect = memoCanvas.getBoundingClientRect();
+  return { x: e.clientX - rect.left, y: e.clientY - rect.top };
+}
+
+memoCanvas.addEventListener("pointerdown", e => {
+  if (!session) return;
+  e.preventDefault();
+  memoCanvas.setPointerCapture(e.pointerId);
+  drawing = true;
+  const qId = currentQ().id;
+  if (!memoStrokesByQ[qId]) memoStrokesByQ[qId] = [];
+  const color = memoTool === "red" ? "#dc2626" : "#111827";
+  curStroke = { tool: memoTool, color, width: memoTool === "red" ? 3.2 : 2.6, pts: [getCanvasPos(e)] };
+  memoStrokesByQ[qId].push(curStroke);
+  redrawMemo();
+});
+
+memoCanvas.addEventListener("pointermove", e => {
+  if (!drawing || !curStroke) return;
+  e.preventDefault();
+  curStroke.pts.push(getCanvasPos(e));
+  redrawMemo();
+});
+
+function endStroke() {
+  if (!drawing) return;
+  drawing = false;
+  curStroke = null;
+  if (session) {
+    const qId = currentQ().id;
+    $("memoBtn").classList.toggle("has-memo", !!(memoStrokesByQ[qId] && memoStrokesByQ[qId].length));
+  }
+}
+memoCanvas.addEventListener("pointerup", endStroke);
+memoCanvas.addEventListener("pointercancel", endStroke);
+window.addEventListener("resize", () => { if (memoOpen) resizeMemoCanvas(); });
+
+// ===== Event Wiring =====
+document.querySelectorAll(".seg-btn").forEach(btn => {
+  btn.onclick = () => {
+    store.prefs.studyMode = btn.dataset.mode;
+    saveStore();
+    document.querySelectorAll(".seg-btn").forEach(b => b.classList.toggle("active", b === btn));
+  };
+});
+
+$("shuffleToggle").onchange = e => {
+  store.prefs.shuffle = e.target.checked;
+  saveStore();
+};
+
+$("resumeBtn").onclick = () => {
+  if (store.session) startSession(store.session);
+};
+
+$("discardResumeBtn").onclick = () => {
+  store.session = null;
+  saveStore();
+  renderHome();
+  showToast("途中セーブを破棄しました");
+};
+
+$("revengeCard").onclick = launchRevenge;
+
+$("backMenuBtn").onclick = () => {
+  persistSession();
+  renderHome();
+  showToast("💾 進捗を自動保存しました");
+};
+
+$("goMenuBtn").onclick = renderHome;
+
+$("starBtn").onclick = () => {
+  const q = currentQ();
+  if (store.starred[q.id]) {
+    delete store.starred[q.id];
+    showToast("苦手マークを解除しました");
+  } else {
+    store.starred[q.id] = true;
+    showToast("★ 苦手ストックに追加しました");
+  }
+  saveStore();
+  renderQuestion();
+};
+
+$("hintBtn").onclick = () => {
+  const hidden = $("hintBox").classList.toggle("hidden");
+  $("hintBtn").classList.toggle("active", !hidden);
+  if (!hidden) $("hintBox").scrollIntoView({ behavior: "smooth", block: "nearest" });
+};
+
+$("memoBtn").onclick = () => memoOpen ? closeMemo() : openMemo();
+$("closeMemoBtn").onclick = closeMemo;
+$("penBlackBtn").onclick = () => setMemoTool("black");
+$("penRedBtn").onclick = () => setMemoTool("red");
+$("eraserBtn").onclick = () => setMemoTool("eraser");
+$("undoBtn").onclick = () => {
+  if (!session) return;
+  const arr = memoStrokesByQ[currentQ().id];
+  if (arr && arr.length) { arr.pop(); redrawMemo(); }
+};
+$("clearMemoBtn").onclick = () => {
+  if (!session) return;
+  memoStrokesByQ[currentQ().id] = [];
+  redrawMemo();
+  $("memoBtn").classList.remove("has-memo");
+};
+$("memoModeBtn").onclick = () => {
+  memoOverlay = !memoOverlay;
+  openMemo();
+  showToast(memoOverlay ? "透過モード：問題の上に直接書けます" : "下部メモモードに切替");
+};
+
+$("prevBtn").onclick = () => {
+  if (session.idx > 0) {
+    session.idx--;
+    persistSession();
+    renderQuestion();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+};
+
+$("nextBtn").onclick = () => {
+  if (session.idx < session.qIds.length - 1) {
+    session.idx++;
+    persistSession();
+    renderQuestion();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+};
+
+$("finishBtn").onclick = showResult;
+
+$("openMapBtn").onclick = openMapSheet;
+$("closeMapBtn").onclick = () => $("mapSheet").classList.add("hidden");
+$("mapSheet").onclick = e => { if (e.target === $("mapSheet")) $("mapSheet").classList.add("hidden"); };
+
+// Backup / Restore / Reset
+$("exportBtn").onclick = () => {
+  const ta = $("backupTa");
+  ta.classList.remove("hidden");
+  const code = btoa(unescape(encodeURIComponent(JSON.stringify(store))));
+  ta.value = code;
+  ta.select();
+  try { navigator.clipboard.writeText(code); showToast("セーブコードをコピーしました"); }
+  catch (e) { showToast("コードを表示しました（全選択してコピー）"); }
+};
+
+$("importBtn").onclick = () => {
+  const ta = $("backupTa");
+  if (ta.classList.contains("hidden")) {
+    ta.classList.remove("hidden");
+    ta.value = "";
+    ta.focus();
+    showToast("コードを貼り付けてもう一度押してください");
+    return;
+  }
+  try {
+    const decoded = JSON.parse(decodeURIComponent(escape(atob(ta.value.trim()))));
+    if (!decoded || typeof decoded !== "object") throw new Error("invalid");
+    store = Object.assign(defaultStore(), decoded);
+    saveStore();
+    renderHome();
+    showToast("✅ セーブデータを復元しました！");
+  } catch (e) {
+    showToast("❌ コードの形式が正しくありません");
+  }
+};
+
+$("resetAllBtn").onclick = () => {
+  if (confirm("習得記録・苦手ストック・途中セーブをすべて初期化しますか？")) {
+    store = defaultStore();
+    saveStore();
+    renderHome();
+    showToast("進捗データを初期化しました");
+  }
+};
+
+// Save reliably when iOS Safari suspends / backgrounds tab
+window.addEventListener("pagehide", () => { if (session) persistSession(); });
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden" && session) persistSession();
+});
+
+// Init
+renderHome();
+</script>
+</body>
+</html>
