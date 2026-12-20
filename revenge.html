@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="残り7弱点リベンジ">
+<meta name="theme-color" content="#ffffff">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%231b5e3a'/%3E%3Ctext x='90' y='80' font-family='sans-serif' font-size='40' font-weight='800' fill='%23ffffff' text-anchor='middle'%3E7弱点%3C/text%3E%3Ctext x='90' y='128' font-family='sans-serif' font-size='26' font-weight='800' fill='%23fde047' text-anchor='middle'%3E超入門21問%3C/text%3E%3C/svg%3E">
+<title>残り7弱点 超入門リベンジドリル21問｜iPhone17専用</title>
+<style>
+  :root {
+    --primary: #1b5e3a;
+    --primary-light: #2b7a4f;
+    --primary-pale: #eaf5ef;
+    --accent: #d97706;
+    --accent-pale: #fef3c7;
+    --danger: #dc2626;
+    --danger-pale: #fef2f2;
+    --success: #15803d;
+    --success-pale: #ecfdf5;
+    --info: #1d4ed8;
+    --info-pale: #eff6ff;
+    --star: #f59e0b;
+    --star-pale: #fffbeb;
+    --bg: #f4f6f5;
+    --card: #ffffff;
+    --text: #111827;
+    --sub: #4b5563;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --border-strong: #d1d5db;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 16px rgba(17,24,39,0.07);
+    --sat: env(safe-area-inset-top, 0px);
+    --sab: env(safe-area-inset-bottom, 0px);
+    --header-h: 3.2rem;
+    --bottom-h: 4.4rem;
+    --font-scale: 1;
+  }
+
+  /* iPhone 17 full-width fluid scaling (immune to Safari zoom/Desktop mode) */
+  html {
+    font-size: calc(clamp(16px, 4.35vw, 46px) * var(--font-scale));
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    -webkit-text-size-adjust: 100%;
+    overscroll-behavior-y: none;
+  }
+  html.font-lg { --font-scale: 1.14; }
+  @media (hover: hover) and (pointer: fine) and (min-width: 900px) {
+    html { font-size: calc(17px * var(--font-scale)); }
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  button, input, textarea { font-family: inherit; touch-action: manipulation; }
+  .hidden { display: none !important; }
+
+  /* ===== Top Header ===== */
+  .app-header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(255,255,255,0.94);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border-bottom: 1px solid var(--border);
+    padding-top: var(--sat);
+  }
+  .header-row {
+    width: 100%;
+    margin: 0 auto;
+    height: var(--header-h);
+    padding: 0 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+  }
+  .brand-title {
+    font-size: 1.04rem;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 0.32rem;
+    white-space: nowrap;
+  }
+  .brand-badge {
+    font-size: 0.72rem;
+    font-weight: 800;
+    background: #fef3c7;
+    color: #b45309;
+    padding: 0.14rem 0.45rem;
+    border-radius: 999px;
+  }
+  .font-toggle-btn {
+    border: 1.5px solid var(--border-strong);
+    background: #fff;
+    color: var(--text);
+    font-size: 0.8rem;
+    font-weight: 800;
+    padding: 0.3rem 0.6rem;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .font-toggle-btn.active {
+    border-color: var(--primary);
+    background: var(--primary-pale);
+    color: var(--primary);
+  }
+  .hdr-btn {
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    font-size: 0.96rem;
+    font-weight: 800;
+    padding: 0.4rem 0.3rem;
+    border-radius: 0.55rem;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .hdr-btn:active { background: var(--primary-pale); }
+  .hdr-center-pill {
+    border: 1px solid var(--border-strong);
+    background: #f9fafb;
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 800;
+    padding: 0.32rem 0.72rem;
+    border-radius: 999px;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .hdr-right { display: flex; align-items: center; gap: 0.32rem; }
+  .timer-pill {
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: var(--sub);
+    font-variant-numeric: tabular-nums;
+    background: #f3f4f6;
+    padding: 0.26rem 0.52rem;
+    border-radius: 999px;
+  }
+  .streak-pill {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: #b45309;
+    background: var(--accent-pale);
+    padding: 0.26rem 0.48rem;
+    border-radius: 999px;
+  }
+  .top-progress-track { width: 100%; height: 0.22rem; background: #e5e7eb; overflow: hidden; }
+  .top-progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--primary), #34a853); transition: width 0.25s ease; }
+
+  /* ===== Main Layout ===== */
+  .main-wrap {
+    width: 100%;
+    margin: 0 auto;
+    padding: calc(var(--sat) + var(--header-h) + 0.65rem) 0.6rem calc(var(--sab) + 1.8rem);
+    min-height: 100dvh;
+  }
+  body.in-drill .main-wrap { padding-bottom: calc(var(--sab) + var(--bottom-h) + 1.4rem); }
+  body.in-drill.memo-dock-open .main-wrap { padding-bottom: calc(44dvh + var(--sab) + 1.4rem); }
+  @media (hover: hover) and (pointer: fine) and (min-width: 900px) {
+    .header-row, .main-wrap, .bottom-bar-inner, .sheet-box { max-width: 520px; }
+  }
+
+  .card {
+    background: var(--card);
+    border-radius: 0.95rem;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    padding: 0.95rem;
+    margin-bottom: 0.7rem;
+  }
+
+  /* Hero */
+  .hero-card {
+    background: linear-gradient(135deg, #1b5e3a 0%, #247348 100%);
+    color: #fff;
+    border: none;
+    box-shadow: var(--shadow-md);
+    padding: 1.05rem;
+  }
+  .hero-kicker {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 800;
+    background: rgba(253, 224, 71, 0.22);
+    color: #fde047;
+    padding: 0.16rem 0.6rem;
+    border-radius: 999px;
+    margin-bottom: 0.45rem;
+  }
+  .hero-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 0.5rem; margin-bottom: 0.65rem; }
+  .hero-label { font-size: 0.85rem; opacity: 0.92; font-weight: 700; }
+  .hero-num { font-size: 1.95rem; font-weight: 900; line-height: 1.1; font-variant-numeric: tabular-nums; margin-top: 0.15rem; }
+  .hero-num small { font-size: 0.92rem; font-weight: 700; opacity: 0.9; margin-left: 0.2rem; }
+  .hero-chip { background: rgba(255,255,255,0.2); padding: 0.3rem 0.65rem; border-radius: 999px; font-size: 0.82rem; font-weight: 800; white-space: nowrap; }
+  .hero-bar { height: 0.52rem; border-radius: 999px; background: rgba(255,255,255,0.24); overflow: hidden; }
+  .hero-bar-fill { height: 100%; border-radius: 999px; background: #fde047; transition: width 0.35s ease; }
+
+  /* Resume & Revenge Banners */
+  .resume-card { background: #fffbeb; border: 1.5px solid #f59e0b; padding: 0.9rem; }
+  .resume-head { display: flex; align-items: center; justify-content: space-between; gap: 0.4rem; margin-bottom: 0.35rem; }
+  .resume-tag { font-size: 0.78rem; font-weight: 800; color: #b45309; background: #fef3c7; padding: 0.16rem 0.52rem; border-radius: 999px; }
+  .resume-meta { font-size: 0.94rem; font-weight: 800; margin-bottom: 0.6rem; }
+  .resume-actions { display: flex; gap: 0.45rem; }
+
+  .revenge-card {
+    background: #fef2f2;
+    border: 1.5px solid #fca5a5;
+    padding: 0.9rem;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+  }
+  .revenge-card:active { transform: scale(0.985); }
+  .revenge-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+  .revenge-title { font-size: 1.02rem; font-weight: 800; color: #991b1b; }
+  .revenge-count { background: var(--danger); color: #fff; font-size: 0.85rem; font-weight: 800; padding: 0.2rem 0.6rem; border-radius: 999px; }
+  .revenge-sub { font-size: 0.84rem; color: #7f1d1d; margin-top: 0.25rem; }
+
+  .sec-title { font-size: 0.88rem; font-weight: 800; color: var(--sub); margin: 0.85rem 0.2rem 0.45rem; }
+
+  /* Priority Group Header */
+  .group-pill {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 800;
+    padding: 0.16rem 0.55rem;
+    border-radius: 999px;
+    margin-right: 0.3rem;
+  }
+  .gp-red { background: #fee2e2; color: #b91c1c; }
+  .gp-amber { background: #fef3c7; color: #b45309; }
+
+  /* Topic Cards on Home */
+  .topic-list { display: flex; flex-direction: column; gap: 0.6rem; }
+  .topic-item {
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: 0.95rem;
+    padding: 0.9rem 0.95rem;
+    cursor: pointer;
+    transition: transform 0.12s ease, border-color 0.15s ease;
+  }
+  .topic-item:active { transform: scale(0.985); border-color: var(--primary); background: #f8fbf9; }
+  .topic-top { display: flex; justify-content: space-between; align-items: center; gap: 0.45rem; }
+  .topic-name { font-size: 1.02rem; font-weight: 800; color: var(--text); }
+  .topic-badge { font-size: 0.8rem; font-weight: 800; padding: 0.18rem 0.55rem; border-radius: 999px; background: var(--primary-pale); color: var(--primary); white-space: nowrap; }
+  .topic-badge.done { background: #dcfce7; color: #15803d; }
+  .topic-hook { font-size: 0.86rem; color: var(--primary); font-weight: 700; margin: 0.28rem 0 0.45rem; line-height: 1.4; }
+  .part-prog-row { display: flex; align-items: center; gap: 0.55rem; }
+  .part-bar { flex: 1; height: 0.42rem; border-radius: 999px; background: #edf1ef; overflow: hidden; }
+  .part-bar-fill { height: 100%; border-radius: 999px; background: var(--primary-light); transition: width 0.3s ease; }
+  .part-prog-txt { font-size: 0.8rem; font-weight: 800; color: var(--sub); font-variant-numeric: tabular-nums; min-width: 4rem; text-align: right; }
+
+  /* Buttons */
+  .btn {
+    border: none;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    font-size: 0.96rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+  }
+  .btn:active:not(:disabled) { transform: scale(0.97); }
+  .btn:disabled { opacity: 0.4; }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-accent { background: var(--accent); color: #fff; }
+  .btn-danger { background: var(--danger); color: #fff; }
+  .btn-info { background: var(--info-pale); color: var(--info); border: 1.5px solid #bfdbfe; }
+  .btn-soft { background: #eef1ef; color: var(--text); }
+  .btn-outline { background: #fff; color: var(--sub); border: 1.5px solid var(--border-strong); }
+  .btn-sm { padding: 0.55rem 0.78rem; font-size: 0.86rem; border-radius: 0.65rem; }
+  .btn-block { width: 100%; }
+
+  /* ===== Visual Intro Lesson Screen (15-sec card before solving!) ===== */
+  .lesson-card {
+    background: #fff;
+    border: 2px solid var(--primary);
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+  }
+  .lesson-kicker {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-pale);
+    display: inline-block;
+    padding: 0.18rem 0.6rem;
+    border-radius: 999px;
+    margin-bottom: 0.45rem;
+  }
+  .lesson-title {
+    font-size: 1.18rem;
+    font-weight: 900;
+    color: var(--text);
+    margin: 0 0 0.55rem;
+    line-height: 1.35;
+  }
+  .lesson-svg-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.8rem;
+    padding: 0.65rem;
+    margin: 0.55rem 0 0.75rem;
+  }
+  .lesson-svg-box svg { width: 100%; height: auto; display: block; }
+  .lesson-rule {
+    background: #fffbeb;
+    border-left: 0.28rem solid #f59e0b;
+    padding: 0.65rem 0.8rem;
+    border-radius: 0 0.65rem 0.65rem 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+  }
+  .lesson-rule strong { color: #b45309; }
+
+  /* ===== Question Card ===== */
+  .q-head-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.45rem; margin-bottom: 0.6rem; }
+  .q-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+  .tag-step {
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+  }
+  .step-1 { background: #dcfce7; color: #166534; }
+  .step-2 { background: #dbeafe; color: #1e40af; }
+  .step-3 { background: #fee2e2; color: #b91c1c; }
+  .tag-topic { font-size: 0.78rem; font-weight: 700; padding: 0.18rem 0.55rem; border-radius: 999px; background: #f3f4f6; color: var(--sub); }
+
+  .star-btn {
+    border: 1.5px solid var(--border-strong);
+    background: #fff;
+    color: var(--sub);
+    border-radius: 999px;
+    padding: 0.3rem 0.65rem;
+    font-size: 0.82rem;
+    font-weight: 800;
+    cursor: pointer;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  .star-btn.starred { border-color: var(--star); background: var(--star-pale); color: #b45309; }
+
+  .inline-guide-btn {
+    width: 100%;
+    border: 1.5px dashed #86efac;
+    background: #f0fdf4;
+    color: #166534;
+    border-radius: 0.7rem;
+    padding: 0.48rem 0.7rem;
+    font-size: 0.86rem;
+    font-weight: 800;
+    cursor: pointer;
+    margin-bottom: 0.65rem;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .inline-guide-box {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.75rem;
+    padding: 0.6rem;
+    margin-bottom: 0.75rem;
+  }
+  .inline-guide-box svg { width: 100%; height: auto; display: block; }
+
+  .hint-drawer {
+    background: var(--info-pale);
+    border: 1.5px solid #bfdbfe;
+    border-radius: 0.75rem;
+    padding: 0.7rem 0.85rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.94rem;
+    color: #1e3a8a;
+    line-height: 1.55;
+  }
+  .hint-more-btn {
+    margin-top: 0.45rem;
+    border: 1px solid #93c5fd;
+    background: #fff;
+    color: var(--info);
+    border-radius: 0.55rem;
+    padding: 0.35rem 0.65rem;
+    font-size: 0.82rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+
+  .q-stem { font-size: 1.12rem; font-weight: 700; line-height: 1.65; color: var(--text); margin-bottom: 0.7rem; }
+  .q-stem u { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18rem; text-decoration-color: var(--primary); }
+  .q-quote {
+    background: #f8fafc;
+    border-left: 0.25rem solid var(--primary-light);
+    padding: 0.65rem 0.8rem;
+    margin: 0.55rem 0 0.75rem;
+    border-radius: 0 0.65rem 0.65rem 0;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+  .q-table { width: 100%; border-collapse: collapse; margin: 0.55rem 0 0.75rem; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+  .q-table th, .q-table td { border: 1px solid #cbd5e1; padding: 0.48rem 0.5rem; text-align: right; }
+  .q-table th { background: var(--primary-pale); color: var(--primary); text-align: center; font-weight: 800; font-size: 0.88rem; }
+  .q-table td:first-child { text-align: left; font-weight: 700; }
+
+  .options-list { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 0.65rem; }
+  .opt-item {
+    width: 100%;
+    min-height: 3.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.75rem 0.85rem;
+    border-radius: 0.85rem;
+    border: 1.5px solid var(--border-strong);
+    background: #fff;
+    color: var(--text);
+    text-align: left;
+    font-size: 1.02rem;
+    line-height: 1.48;
+    cursor: pointer;
+  }
+  .opt-item:active:not(:disabled) { transform: scale(0.985); background: #f3f7f5; }
+  .opt-item.correct-ans { border-color: var(--success); background: var(--success-pale); font-weight: 700; }
+  .opt-item.wrong-ans { border-color: var(--danger); background: var(--danger-pale); }
+  .opt-num {
+    flex-shrink: 0;
+    width: 1.75rem; height: 1.75rem;
+    border-radius: 50%;
+    background: #f3f4f6;
+    color: var(--sub);
+    font-weight: 800;
+    font-size: 0.92rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .opt-item.correct-ans .opt-num { background: var(--success); color: #fff; }
+  .opt-item.wrong-ans .opt-num { background: var(--danger); color: #fff; }
+
+  .instant-fb { margin-top: 0.85rem; padding: 0.9rem; border-radius: 0.85rem; font-size: 0.96rem; line-height: 1.65; }
+  .instant-fb.ok { background: var(--success-pale); border: 1.5px solid #86efac; }
+  .instant-fb.ng { background: var(--danger-pale); border: 1.5px solid #fca5a5; }
+  .fb-head { font-weight: 800; font-size: 1.06rem; margin-bottom: 0.4rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.4rem; }
+  .instant-fb code, .exp-box code { background: rgba(17,24,39,0.06); padding: 0.08rem 0.35rem; border-radius: 0.3rem; font-family: ui-monospace, monospace; font-size: 0.9em; }
+
+  /* ===== Bottom Thumb Bar ===== */
+  .bottom-bar {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 120;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border-top: 1px solid var(--border);
+    padding: 0.5rem 0.65rem calc(0.55rem + var(--sab));
+  }
+  .bottom-bar-inner {
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 3.7rem 4.3rem 4.3rem 1fr;
+    gap: 0.45rem;
+    align-items: center;
+  }
+  .tb-btn {
+    height: 3.15rem;
+    border-radius: 0.8rem;
+    border: 1px solid var(--border-strong);
+    background: #f9fafb;
+    color: var(--text);
+    font-size: 0.78rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.08rem;
+    position: relative;
+  }
+  .tb-btn:disabled { opacity: 0.35; }
+  .tb-btn .ico { font-size: 1.12rem; line-height: 1; }
+  .tb-btn.active { background: var(--info-pale); border-color: #93c5fd; color: var(--info); }
+  .tb-btn.has-memo::after { content: ""; position: absolute; top: 0.35rem; right: 0.45rem; width: 0.45rem; height: 0.45rem; border-radius: 50%; background: var(--accent); }
+  .tb-next {
+    height: 3.15rem;
+    border-radius: 0.8rem;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    font-size: 1.04rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .tb-next.accent { background: var(--accent); }
+  .tb-next.pulse { box-shadow: 0 0 0 0.2rem rgba(27,94,58,0.24); }
+
+  /* ===== Scratchpad ===== */
+  .memo-panel {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 200;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-top: 2px solid var(--primary);
+    box-shadow: 0 -8px 28px rgba(0,0,0,0.16);
+    height: calc(44dvh + var(--sab));
+    padding-bottom: var(--sab);
+  }
+  .memo-panel.overlay-mode {
+    top: calc(var(--sat) + var(--header-h));
+    height: auto;
+    background: rgba(255,255,255,0.22);
+    border-top: 2px solid var(--info);
+    box-shadow: none;
+  }
+  .memo-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.35rem;
+    padding: 0.45rem 0.55rem;
+    background: rgba(248,250,252,0.96);
+    border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+  }
+  .memo-tools-left, .memo-tools-right { display: flex; align-items: center; gap: 0.3rem; flex-shrink: 0; }
+  .m-btn { border: 1px solid var(--border-strong); background: #fff; color: var(--text); border-radius: 0.55rem; padding: 0.4rem 0.55rem; font-size: 0.84rem; font-weight: 800; cursor: pointer; white-space: nowrap; }
+  .m-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .m-btn.red.active { background: var(--danger); border-color: var(--danger); color: #fff; }
+  .m-btn.close-btn { background: #111827; color: #fff; border-color: #111827; }
+  .memo-canvas-wrap {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    background-image: linear-gradient(to right, rgba(27,94,58,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(27,94,58,0.06) 1px, transparent 1px);
+    background-size: 1.25rem 1.25rem;
+  }
+  .memo-panel.overlay-mode .memo-canvas-wrap { background-image: none; }
+  #memoCanvas { width: 100%; height: 100%; display: block; touch-action: none; }
+  .memo-hint-watermark { position: absolute; left: 0.75rem; bottom: 0.5rem; font-size: 0.8rem; color: rgba(107,114,128,0.7); pointer-events: none; }
+
+  /* ===== Problem Map Sheet ===== */
+  .sheet-backdrop { position: fixed; inset: 0; z-index: 250; background: rgba(17,24,39,0.45); display: flex; align-items: flex-end; justify-content: center; }
+  .sheet-box { width: 100%; max-height: 75dvh; background: #fff; border-radius: 1.2rem 1.2rem 0 0; padding: 1rem 0.9rem calc(1.1rem + var(--sab)); display: flex; flex-direction: column; }
+  .sheet-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+  .sheet-title { font-size: 1.02rem; font-weight: 800; }
+  .map-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.45rem; overflow-y: auto; }
+  .map-dot { height: 2.8rem; border-radius: 0.65rem; border: 1.5px solid var(--border-strong); background: #fff; font-size: 0.95rem; font-weight: 800; cursor: pointer; position: relative; }
+  .map-dot.cur { border-color: var(--primary); box-shadow: 0 0 0 0.14rem rgba(27,94,58,0.28); }
+  .map-dot.ok { background: var(--success); border-color: var(--success); color: #fff; }
+  .map-dot.ng { background: var(--danger); border-color: var(--danger); color: #fff; }
+  .map-dot.starred::after { content: "★"; position: absolute; top: 0.08rem; right: 0.18rem; font-size: 0.68rem; color: #fbbf24; }
+
+  /* ===== Result ===== */
+  .res-hero { text-align: center; padding: 1.25rem 0.95rem; background: linear-gradient(135deg, var(--primary-pale), #fff); border: 1.5px solid #c6e6d3; }
+  .res-score { font-size: 2.2rem; font-weight: 900; color: var(--primary); font-variant-numeric: tabular-nums; margin: 0.3rem 0; }
+  .res-sub { font-size: 0.92rem; color: var(--sub); font-weight: 700; }
+  .res-actions { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.85rem; }
+  .res-actions-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+  .review-item { background: #fff; border: 1px solid var(--border); border-radius: 0.9rem; padding: 0.9rem; margin-bottom: 0.65rem; }
+  .review-item.ok { border-left: 0.3rem solid var(--success); }
+  .review-item.ng { border-left: 0.3rem solid var(--danger); }
+  .exp-box { margin-top: 0.5rem; padding: 0.65rem 0.75rem; background: #f8fafc; border-radius: 0.65rem; border: 1px solid #e2e8f0; font-size: 0.94rem; line-height: 1.6; }
+
+  details.data-box { margin-top: 0.9rem; background: #fff; border: 1px solid var(--border); border-radius: 0.9rem; padding: 0.8rem 0.9rem; font-size: 0.9rem; color: var(--sub); }
+  details.data-box summary { font-weight: 800; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+  details.data-box summary::-webkit-details-marker { display: none; }
+  .backup-ta { width: 100%; height: 4.8rem; margin: 0.5rem 0; padding: 0.5rem; border: 1px solid var(--border-strong); border-radius: 0.65rem; font-size: 0.88rem; font-family: ui-monospace, monospace; }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(var(--sab) + var(--bottom-h) + 1rem);
+    transform: translateX(-50%) translateY(1rem);
+    z-index: 300;
+    background: rgba(17,24,39,0.92);
+    color: #fff;
+    padding: 0.55rem 1rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 800;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    white-space: nowrap;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+</style>
+</head>
+<body>
+
+<header class="app-header">
+  <div class="header-row" id="hdrHome">
+    <div class="brand-title">残り7弱点リベンジ <span class="brand-badge">超入門21問</span></div>
+    <button class="font-toggle-btn" id="fontSizeBtn" type="button">文字:標準</button>
+  </div>
+  <div class="header-row hidden" id="hdrDrill">
+    <button class="hdr-btn" id="backMenuBtn" type="button">‹ 戻る</button>
+    <button class="hdr-center-pill" id="openMapBtn" type="button"><span id="hdrProg">1 / 3</span> ▼</button>
+    <div class="hdr-right">
+      <span class="streak-pill hidden" id="streakPill">🔥2</span>
+      <span class="timer-pill" id="hdrTimer">00:00</span>
+    </div>
+  </div>
+  <div class="top-progress-track hidden" id="topProgTrack"><div class="top-progress-fill" id="topProgFill"></div></div>
+</header>
+
+<main class="main-wrap">
+
+  <!-- ===== HOME SCREEN ===== -->
+  <section id="homeScreen">
+    <div class="card hero-card">
+      <div class="hero-kicker">🎉 前回 28/38問習得（Part A 全問制覇！）</div>
+      <div class="hero-top">
+        <div>
+          <div class="hero-label">残り7弱点・完全撃破の進捗</div>
+          <div class="hero-num"><span id="heroMastered">0</span><small>/ 21問（<span id="heroPct">0</span>%）</small></div>
+        </div>
+        <span class="hero-chip" id="heroToday">今日 0問</span>
+      </div>
+      <div class="hero-bar"><div class="hero-bar-fill" id="heroBarFill" style="width:0%"></div></div>
+    </div>
+
+    <!-- Resume -->
+    <div class="card resume-card hidden" id="resumeCard">
+      <div class="resume-head">
+        <span class="resume-tag">⏯ 途中セーブあり</span>
+        <span style="font-size:0.78rem; color:#92400e;" id="resumeTime"></span>
+      </div>
+      <div class="resume-meta" id="resumeMeta"></div>
+      <div class="resume-actions">
+        <button class="btn btn-accent btn-sm" id="resumeBtn" type="button" style="flex:1;">続きから再開</button>
+        <button class="btn btn-outline btn-sm" id="discardResumeBtn" type="button">破棄</button>
+      </div>
+    </div>
+
+    <!-- Revenge Stock -->
+    <button class="card revenge-card hidden" id="revengeCard" type="button">
+      <div class="revenge-top">
+        <span class="revenge-title">🔥 間違い・★苦手だけ集中リベンジ</span>
+        <span class="revenge-count" id="revengeCount">0問</span>
+      </div>
+      <div class="revenge-sub" id="revengeSub"></div>
+    </button>
+
+    <!-- All-in-one Quick Launch -->
+    <button class="btn btn-primary btn-block" id="startAllBtn" type="button" style="margin-bottom:0.65rem;">
+      🚀 7弱点すべて一気に総仕上げ（全21問）
+    </button>
+
+    <div class="sec-title"><span class="group-pill gp-amber">最重要</span>「％・小数」アレルギーを一撃解消（3テーマ）</div>
+    <div class="topic-list" id="topicListPct"></div>
+
+    <div class="sec-title"><span class="group-pill gp-red">惜しい×4</span>ミスした型だけ図解で一発修正（4テーマ）</div>
+    <div class="topic-list" id="topicListFix"></div>
+
+    <!-- Share Progress & Save Code -->
+    <div class="card" style="margin-top:0.85rem; padding:0.85rem;">
+      <div style="font-size:0.92rem; font-weight:800; color:var(--primary); margin-bottom:0.45rem;">📊 進捗レポート共有（LINE送信・AI診断用）</div>
+      <button class="btn btn-info btn-block btn-sm" id="copyReportHomeBtn" type="button">📋 今の習得状況をレポートコピー</button>
+    </div>
+
+    <details class="data-box">
+      <summary><span>⚙️ セーブコード出力・復元・初期化</span><span>▼</span></summary>
+      <div style="margin-top:0.6rem;">
+        <div style="display:flex; gap:0.45rem;">
+          <button class="btn btn-soft btn-sm" id="exportBtn" type="button" style="flex:1;">セーブコード出力</button>
+          <button class="btn btn-soft btn-sm" id="importBtn" type="button" style="flex:1;">コードから復元</button>
+        </div>
+        <textarea class="backup-ta hidden" id="backupTa" placeholder="コードを貼り付けて「コードから復元」をタップ"></textarea>
+        <div style="margin-top:0.65rem; text-align:right;">
+          <button class="btn btn-outline btn-sm" id="resetAllBtn" type="button" style="color:var(--danger); border-color:#fca5a5;">進捗を初期化</button>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- ===== VISUAL INTRO LESSON SCREEN (before topic drill) ===== -->
+  <section id="lessonScreen" class="hidden">
+    <div class="lesson-card">
+      <div class="lesson-kicker" id="lessonKicker">📖 まず15秒だけ図解を見る！</div>
+      <h2 class="lesson-title" id="lessonTitle"></h2>
+      <div class="lesson-svg-box" id="lessonSvg"></div>
+      <div class="lesson-rule" id="lessonRule"></div>
+      <button class="btn btn-primary btn-block" id="lessonStartBtn" type="button" style="padding:0.9rem; font-size:1.05rem;">
+        なるほど！超入門の1問目へ進む →
+      </button>
+    </div>
+    <button class="btn btn-soft btn-block btn-sm" id="lessonBackBtn" type="button">← メニューへ戻る</button>
+  </section>
+
+  <!-- ===== DRILL SCREEN ===== -->
+  <section id="drillScreen" class="hidden">
+    <div class="card">
+      <div class="q-head-row">
+        <div class="q-tags">
+          <span class="tag-step" id="qStepBadge"></span>
+          <span class="tag-topic" id="qTopic"></span>
+        </div>
+        <button class="star-btn" id="starBtn" type="button">☆ 苦手</button>
+      </div>
+
+      <button class="inline-guide-btn" id="inlineGuideBtn" type="button">
+        <span>📖 このテーマの図解を見る</span>
+        <span id="inlineGuideArrow">▼</span>
+      </button>
+      <div class="inline-guide-box hidden" id="inlineGuideBox"></div>
+
+      <div class="hint-drawer hidden" id="hintBox"></div>
+      <div class="q-stem" id="qStem"></div>
+      <div id="qExtra"></div>
+      <div class="options-list" id="optionsList"></div>
+      <div class="instant-fb hidden" id="instantFb"></div>
+    </div>
+  </section>
+
+  <!-- ===== RESULT SCREEN ===== -->
+  <section id="resultScreen" class="hidden">
+    <div class="card res-hero">
+      <div style="font-size:0.86rem; font-weight:800; color:var(--sub);" id="resTitle"></div>
+      <div class="res-score" id="scoreBig">0 / 0</div>
+      <div class="res-sub" id="scoreSub"></div>
+      <div class="res-actions">
+        <button class="btn btn-danger btn-block hidden" id="retryWrongBtn" type="button">🔥 間違えた問題だけ即リベンジ</button>
+        <button class="btn btn-info btn-block" id="copyReportResBtn" type="button">📋 結果レポートをLINE用にコピー</button>
+        <div class="res-actions-row">
+          <button class="btn btn-primary" id="retrySameBtn" type="button">もう1周する</button>
+          <button class="btn btn-soft" id="goMenuBtn" type="button">メニューへ</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec-title">振り返り・解説</div>
+    <div id="reviewList"></div>
+  </section>
+
+</main>
+
+<!-- ===== BOTTOM THUMB BAR ===== -->
+<nav class="bottom-bar hidden" id="bottomBar">
+  <div class="bottom-bar-inner">
+    <button class="tb-btn" id="prevBtn" type="button"><span class="ico">‹</span><span>前へ</span></button>
+    <button class="tb-btn" id="hintBtn" type="button"><span class="ico">💡</span><span>ヒント</span></button>
+    <button class="tb-btn" id="memoBtn" type="button"><span class="ico">✏️</span><span>メモ</span></button>
+    <button class="tb-next" id="nextBtn" type="button">次の問題 ›</button>
+    <button class="tb-next accent hidden" id="finishBtn" type="button">結果を見る ›</button>
+  </div>
+</nav>
+
+<!-- ===== FINGER SCRATCHPAD ===== -->
+<section class="memo-panel hidden" id="memoPanel">
+  <div class="memo-toolbar">
+    <div class="memo-tools-left">
+      <button class="m-btn active" id="penBlackBtn" type="button">黒</button>
+      <button class="m-btn red" id="penRedBtn" type="button">赤</button>
+      <button class="m-btn" id="eraserBtn" type="button">消ゴム</button>
+      <button class="m-btn" id="undoBtn" type="button">↩戻す</button>
+      <button class="m-btn" id="clearMemoBtn" type="button">全消</button>
+    </div>
+    <div class="memo-tools-right">
+      <button class="m-btn" id="memoModeBtn" type="button">透過</button>
+      <button class="m-btn close-btn" id="closeMemoBtn" type="button">閉じる</button>
+    </div>
+  </div>
+  <div class="memo-canvas-wrap" id="memoCanvasWrap">
+    <canvas id="memoCanvas"></canvas>
+    <div class="memo-hint-watermark" id="memoWatermark">指でメモ：ゼロ1個消しや4マス表をサッと書けます</div>
+  </div>
+</section>
+
+<!-- ===== PROBLEM MAP SHEET ===== -->
+<div class="sheet-backdrop hidden" id="mapSheet">
+  <div class="sheet-box">
+    <div class="sheet-head">
+      <span class="sheet-title">問題ジャンプ</span>
+      <button class="btn btn-soft btn-sm" id="closeMapBtn" type="button">閉じる</button>
+    </div>
+    <div class="map-grid" id="mapGrid"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const STORAGE_KEY = "fnk_revenge21_iphone_v1";
+
+// ===== 7 VISUAL MINI-LESSONS (Inline crisp SVGs!) =====
+const THEMES = {
+  T1: {
+    key: "T1", group: "pct",
+    title: "① 割合・利益算",
+    hook: "小数禁止！「10％＝ゼロを1個消す」＆「ケーキ割り」だけで解く",
+    rule: "<strong>合言葉：10％＝後ろの0を1個消すだけ！</strong><br>例：1,500円の10％＝<strong>150円</strong>（30％なら150×3＝450円）。<br>さらに「20％引き」は<strong>5コに分けた4コ分（4/5）</strong>、「25％引き」は<strong>4コに分けた3コ分（3/4）</strong>とケーキで考えると逆算も一発！",
+    svg: `<svg viewBox="0 0 360 158" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="352" height="66" rx="10" fill="#eaf5ef" stroke="#86efac"/>
+      <text x="16" y="27" font-size="13" font-weight="800" fill="#1b5e3a">ワザ① 10％＝0を1個消すだけ（小数いらず！）</text>
+      <rect x="16" y="36" width="84" height="26" rx="6" fill="#fff" stroke="#1b5e3a"/>
+      <text x="58" y="54" font-size="14" font-weight="800" text-anchor="middle" fill="#111">1,500円</text>
+      <text x="115" y="54" font-size="14" font-weight="800" fill="#1b5e3a">→</text>
+      <rect x="130" y="36" width="90" height="26" rx="6" fill="#fef3c7" stroke="#d97706"/>
+      <text x="175" y="54" font-size="13" font-weight="800" text-anchor="middle" fill="#b45309">10%＝150円</text>
+      <text x="234" y="54" font-size="14" font-weight="800" fill="#1b5e3a">→</text>
+      <rect x="248" y="36" width="98" height="26" rx="6" fill="#1b5e3a"/>
+      <text x="297" y="54" font-size="13" font-weight="800" text-anchor="middle" fill="#fff">30%＝450円</text>
+
+      <rect x="4" y="80" width="352" height="74" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="16" y="102" font-size="13" font-weight="800" fill="#1d4ed8">ワザ② 定価の逆算は「ケーキ割り」</text>
+      <text x="16" y="122" font-size="12" font-weight="700" fill="#1e3a8a">20％引き ＝ 5等分のうち4コ分（売価÷4 → ×5＝定価！）</text>
+      <rect x="16" y="130" width="56" height="16" rx="3" fill="#2563eb"/>
+      <rect x="76" y="130" width="56" height="16" rx="3" fill="#2563eb"/>
+      <rect x="136" y="130" width="56" height="16" rx="3" fill="#2563eb"/>
+      <rect x="196" y="130" width="56" height="16" rx="3" fill="#2563eb"/>
+      <rect x="256" y="130" width="56" height="16" rx="3" fill="#dbeafe" stroke="#93c5fd" stroke-dasharray="4 2"/>
+      <text x="335" y="143" font-size="11" font-weight="800" text-anchor="middle" fill="#1d4ed8">5コ＝定価</text>
+    </svg>`
+  },
+  T2: {
+    key: "T2", group: "pct",
+    title: "② 増減率の連続変化",
+    hook: "「100円玉からスタート」すれば＋と−のワナに絶対だまされない！",
+    rule: "<strong>合言葉：最初の年を「100」と置いて2回計算するだけ！</strong><br>＋10％して−10％しても元に戻らない（100→110→110の10%は<strong>11</strong>引く→<strong>99</strong>）。基準の数が大きくなるので、同じ％でも金額が変わります！",
+    svg: `<svg viewBox="0 0 360 132" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="352" height="124" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+      <text x="18" y="27" font-size="13" font-weight="800" fill="#b45309">例：1年目＋10％ → 2年目−10％ の流れ</text>
+      <circle cx="52" cy="74" r="30" fill="#1b5e3a"/>
+      <text x="52" y="70" font-size="11" font-weight="700" text-anchor="middle" fill="#fde047">最初</text>
+      <text x="52" y="88" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">100</text>
+      <text x="112" y="64" font-size="12" font-weight="800" text-anchor="middle" fill="#15803d">+10%</text>
+      <text x="112" y="80" font-size="12" font-weight="800" text-anchor="middle" fill="#15803d">(+10)→</text>
+      <circle cx="176" cy="74" r="30" fill="#2563eb"/>
+      <text x="176" y="70" font-size="11" font-weight="700" text-anchor="middle" fill="#bfdbfe">1年目</text>
+      <text x="176" y="88" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">110</text>
+      <text x="240" y="64" font-size="12" font-weight="800" text-anchor="middle" fill="#dc2626">-10%</text>
+      <text x="240" y="80" font-size="12" font-weight="800" text-anchor="middle" fill="#dc2626">(-11!)→</text>
+      <circle cx="306" cy="74" r="30" fill="#dc2626"/>
+      <text x="306" y="70" font-size="11" font-weight="700" text-anchor="middle" fill="#fecaca">2年目</text>
+      <text x="306" y="88" font-size="18" font-weight="900" text-anchor="middle" fill="#fff">99</text>
+      <text x="180" y="119" font-size="12" font-weight="800" text-anchor="middle" fill="#991b1b">結果：100→99 だから「1％減少！」（0％じゃない！）</text>
+    </svg>`
+  },
+  T3: {
+    key: "T3", group: "pct",
+    title: "③ 6割超・7割以上カウント",
+    hook: "割り算は絶対NG！ゼロ1個消し×6（または7）＋「超は×／以上は○」",
+    rule: "<strong>ステップ1：</strong>分母の<strong>0を1個消して×6（70%なら×7）</strong>するだけ！<br><strong>ステップ2：</strong>ちょうどの数値が出たら言葉を確認！<br>・<strong>「超えている（＞）」</strong>＝ちょうどは<strong>×（アウト）</strong><br>・<strong>「以上（≧）」</strong>＝ちょうどは<strong>○（セーフ）</strong>",
+    svg: `<svg viewBox="0 0 360 132" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="352" height="58" rx="10" fill="#eaf5ef" stroke="#86efac"/>
+      <text x="16" y="26" font-size="13" font-weight="800" fill="#1b5e3a">割り算ゼロ！例：400の60％は？</text>
+      <text x="16" y="50" font-size="14" font-weight="800" fill="#111">400 → 0を消して <tspan fill="#1d4ed8">40</tspan> → ×6 ＝ <tspan fill="#dc2626">240</tspan>（一瞬！）</text>
+      <rect x="4" y="70" width="170" height="58" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+      <text x="89" y="94" font-size="14" font-weight="900" text-anchor="middle" fill="#dc2626">60％を「超える」</text>
+      <text x="89" y="116" font-size="13" font-weight="800" text-anchor="middle" fill="#991b1b">ちょうど240は ❌</text>
+      <rect x="186" y="70" width="170" height="58" rx="10" fill="#ecfdf5" stroke="#86efac"/>
+      <text x="271" y="94" font-size="14" font-weight="900" text-anchor="middle" fill="#15803d">60％「以上」</text>
+      <text x="271" y="116" font-size="13" font-weight="800" text-anchor="middle" fill="#166534">ちょうど240は ⭕</text>
+    </svg>`
+  },
+  T4: {
+    key: "T4", group: "fix",
+    title: "④ 集合・ベン図（4マス表パズル）",
+    hook: "Q17リベンジ！公式暗記ゼロ・2×2の4マスを足し引きで埋めるだけ",
+    rule: "<strong>「A＋B＝全体」になるワナで混乱しない魔法の表！</strong><br>① まず<strong>「全体 − どちらもなし ＝ どちらか好き」</strong>を出す。<br>② 次に<strong>「A ＋ B − どちらか好き ＝ 両方好き」</strong>！<br>4マス全部の合計が「全体」になれば100％正解！",
+    svg: `<svg viewBox="0 0 360 144" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="352" height="136" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="18" y="25" font-size="13" font-weight="800" fill="#1b5e3a">例：全体50人（犬28・猫22・なし8）を4マスへ</text>
+      <rect x="18" y="34" width="100" height="30" fill="#eaf5ef" stroke="#94a3b8"/>
+      <rect x="118" y="34" width="76" height="30" fill="#eaf5ef" stroke="#94a3b8"/>
+      <rect x="194" y="34" width="76" height="30" fill="#eaf5ef" stroke="#94a3b8"/>
+      <rect x="270" y="34" width="72" height="30" fill="#e2e8f0" stroke="#94a3b8"/>
+      <text x="156" y="54" font-size="12" font-weight="800" text-anchor="middle" fill="#1b5e3a">猫○</text>
+      <text x="232" y="54" font-size="12" font-weight="800" text-anchor="middle" fill="#1b5e3a">猫×</text>
+      <text x="306" y="54" font-size="12" font-weight="800" text-anchor="middle" fill="#334155">計</text>
+
+      <rect x="18" y="64" width="100" height="32" fill="#eaf5ef" stroke="#94a3b8"/>
+      <rect x="118" y="64" width="76" height="32" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+      <rect x="194" y="64" width="76" height="32" fill="#fff" stroke="#94a3b8"/>
+      <rect x="270" y="64" width="72" height="32" fill="#f1f5f9" stroke="#94a3b8"/>
+      <text x="68" y="85" font-size="12" font-weight="800" text-anchor="middle" fill="#1b5e3a">犬○</text>
+      <text x="156" y="85" font-size="14" font-weight="900" text-anchor="middle" fill="#b45309">両方 8</text>
+      <text x="232" y="85" font-size="13" font-weight="700" text-anchor="middle" fill="#111">20</text>
+      <text x="306" y="85" font-size="13" font-weight="800" text-anchor="middle" fill="#111">28</text>
+
+      <rect x="18" y="96" width="100" height="32" fill="#eaf5ef" stroke="#94a3b8"/>
+      <rect x="118" y="96" width="76" height="32" fill="#fff" stroke="#94a3b8"/>
+      <rect x="194" y="96" width="76" height="32" fill="#fee2e2" stroke="#94a3b8"/>
+      <rect x="270" y="96" width="72" height="32" fill="#f1f5f9" stroke="#94a3b8"/>
+      <text x="68" y="117" font-size="12" font-weight="800" text-anchor="middle" fill="#1b5e3a">犬×</text>
+      <text x="156" y="117" font-size="13" font-weight="700" text-anchor="middle" fill="#111">14</text>
+      <text x="232" y="117" font-size="13" font-weight="800" text-anchor="middle" fill="#dc2626">なし 8</text>
+      <text x="306" y="117" font-size="13" font-weight="800" text-anchor="middle" fill="#111">22</text>
+    </svg>`
+  },
+  T5: {
+    key: "T5", group: "fix",
+    title: "⑤ 加重平均（人数シーソー図）",
+    hook: "Q20リベンジ！足して2で割るワナを「人数が多い方に傾く」で秒殺",
+    rule: "<strong>絶対NG：</strong>男子70点・女子80点だから真ん中の75点！←<strong>人数が違うからダメ！</strong><br><strong>手順：</strong>① <strong>人数が多い方</strong>に平均は引っ張られる（まず選択肢を絞る！）<br>② <strong>（男子の合計点 ＋ 女子の合計点）÷ 全員の人数</strong> で一発！",
+    svg: `<svg viewBox="0 0 360 132" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="352" height="124" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="18" y="26" font-size="13" font-weight="800" fill="#1d4ed8">人数が多い方に平均点はグッと引っ張られる！</text>
+      <line x1="40" y1="84" x2="320" y2="66" stroke="#1e3a8a" stroke-width="5" stroke-linecap="round"/>
+      <polygon points="154,78 140,104 168,104" fill="#d97706"/>
+      <rect x="34" y="42" width="84" height="34" rx="8" fill="#1d4ed8"/>
+      <text x="76" y="57" font-size="11" font-weight="800" text-anchor="middle" fill="#fff">男子 12人</text>
+      <text x="76" y="71" font-size="12" font-weight="800" text-anchor="middle" fill="#fde047">70点</text>
+      <rect x="252" y="30" width="76" height="30" rx="8" fill="#64748b"/>
+      <text x="290" y="44" font-size="11" font-weight="800" text-anchor="middle" fill="#fff">女子 8人</text>
+      <text x="290" y="56" font-size="11" font-weight="800" text-anchor="middle" fill="#e2e8f0">80点</text>
+      <text x="154" y="120" font-size="13" font-weight="900" text-anchor="middle" fill="#b45309">つり合い点＝74点（75点より左！）</text>
+    </svg>`
+  },
+  T6: {
+    key: "T6", group: "fix",
+    title: "⑥ 誤字四字熟語（1文字ツッコミ）",
+    hook: "Q32リベンジ！見慣れ漢字の錯覚を「意味の1文字イメージ」で突破",
+    rule: "<strong>見慣れた漢字（絶対・千歳・語・発）に脳が騙されやすい4大ワナ！</strong><br>・絶<strong>体</strong>絶命（<strong>体</strong>がピンチ！）<br>・千<strong>載</strong>一遇（千年の記<strong>載</strong>・歴史で1回！）<br>・試行錯<strong>誤</strong>（<strong>誤</strong>りながら試す！）<br>・危機一<strong>髪</strong>（<strong>髪の毛</strong>1本の差！）",
+    svg: `<svg viewBox="0 0 360 132" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="170" height="58" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+      <text x="89" y="29" font-size="16" font-weight="900" text-anchor="middle" fill="#111">絶<tspan fill="#dc2626">体</tspan>絶命</text>
+      <text x="89" y="50" font-size="11" font-weight="700" text-anchor="middle" fill="#991b1b">×絶対 → ○体がピンチ</text>
+
+      <rect x="186" y="4" width="170" height="58" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+      <text x="271" y="29" font-size="16" font-weight="900" text-anchor="middle" fill="#111">千<tspan fill="#dc2626">載</tspan>一遇</text>
+      <text x="271" y="50" font-size="11" font-weight="700" text-anchor="middle" fill="#991b1b">×千歳 → ○千年の記載</text>
+
+      <rect x="4" y="70" width="170" height="58" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+      <text x="89" y="95" font-size="16" font-weight="900" text-anchor="middle" fill="#111">試行錯<tspan fill="#dc2626">誤</tspan></text>
+      <text x="89" y="116" font-size="11" font-weight="700" text-anchor="middle" fill="#991b1b">×錯語 → ○誤りを直す</text>
+
+      <rect x="186" y="70" width="170" height="58" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+      <text x="271" y="95" font-size="16" font-weight="900" text-anchor="middle" fill="#111">危機一<tspan fill="#dc2626">髪</tspan></text>
+      <text x="271" y="116" font-size="11" font-weight="700" text-anchor="middle" fill="#991b1b">×一発 → ○髪の毛1本</text>
+    </svg>`
+  },
+  T7: {
+    key: "T7", group: "fix",
+    title: "⑦ 英語前置詞 at / on / in",
+    hook: "Q37リベンジ！「点(at)・カレンダー1マス(on)・大きな箱(in)」",
+    rule: "<strong>サイズが大きい順に3つだけ覚える！</strong><br>・<strong>at</strong>（針の1点）：<code>10:00</code>、<code>Station</code><br>・<strong>on</strong>（カレンダーの1日・曜日）：<code>Monday</code>、<code>January 17</code><br>・<strong>in</strong>（大きな箱：月・年・都市）：<code>April</code>、<code>2027</code>",
+    svg: `<svg viewBox="0 0 360 132" xmlns="http://www.w3.org/2000/svg">
+      <rect x="6" y="8" width="108" height="116" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+      <text x="60" y="34" font-size="20" font-weight="900" text-anchor="middle" fill="#dc2626">at</text>
+      <circle cx="60" cy="54" r="6" fill="#dc2626"/>
+      <text x="60" y="78" font-size="12" font-weight="800" text-anchor="middle" fill="#991b1b">針の1点</text>
+      <text x="60" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#333">10:00 a.m.</text>
+      <text x="60" y="114" font-size="11" font-weight="700" text-anchor="middle" fill="#333">Station</text>
+
+      <rect x="126" y="8" width="108" height="116" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+      <text x="180" y="34" font-size="20" font-weight="900" text-anchor="middle" fill="#d97706">on</text>
+      <rect x="166" y="44" width="28" height="20" rx="3" fill="#f59e0b"/>
+      <text x="180" y="78" font-size="12" font-weight="800" text-anchor="middle" fill="#b45309">1マス(日/曜日)</text>
+      <text x="180" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#333">Monday</text>
+      <text x="180" y="114" font-size="11" font-weight="700" text-anchor="middle" fill="#333">January 17</text>
+
+      <rect x="246" y="8" width="108" height="116" rx="10" fill="#eaf5ef" stroke="#86efac"/>
+      <text x="300" y="34" font-size="20" font-weight="900" text-anchor="middle" fill="#1b5e3a">in</text>
+      <rect x="278" y="42" width="44" height="24" rx="4" fill="none" stroke="#1b5e3a" stroke-width="2.5"/>
+      <text x="300" y="78" font-size="12" font-weight="800" text-anchor="middle" fill="#166534">大きな箱</text>
+      <text x="300" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#333">April (月)</text>
+      <text x="300" y="114" font-size="11" font-weight="700" text-anchor="middle" fill="#333">2027 (年)</text>
+    </svg>`
+  }
+};
+
+const THEME_ORDER = ["T1", "T2", "T3", "T4", "T5", "T6", "T7"];
+
+// ===== 21 ESCALATING QUESTIONS (7 Themes × 3 Steps: 超入門 → 基礎 → 本番) =====
+const QUESTIONS = [
+  // T1: 割合・利益算
+  {
+    id: 1, theme: "T1", step: 1, stepLabel: "Step 1 超入門", topic: "割合・利益算（10%ゼロ消し）",
+    hint1: "まず1,000円の10％はゼロを1個消して「100円」。30％分（＋300円）を足して定価を出そう！",
+    hint2: "定価1,300円の10％＝ゼロを1個消して130円。1,300 − 130 ＝ ？",
+    stem: "原価1,000円の商品に30％の利益を見込んで定価をつけ、定価の10％引きで売った。この商品の<u>売価（売った値段）</u>はいくらか。",
+    extra: "",
+    options: ["1,150円", "1,170円", "1,200円", "1,230円"],
+    answer: 1,
+    explanation: "<strong>正答：2（1,170円）</strong><br>① 1,000円の10％＝100円 → 30％＝300円 → 定価＝<code>1,300円</code><br>② 1,300円の10％＝130円 → 売価＝<code>1,300 − 130 ＝ 1,170円</code>！小数を使わずに解けました！"
+  },
+  {
+    id: 2, theme: "T1", step: 2, stepLabel: "Step 2 基礎", topic: "割合・利益算（利益を出す）",
+    hint1: "25％は「ちょうど4分の1（半分にしてもう1回半分）」！2,000円の4分の1はいくら？",
+    hint2: "定価は2,000＋500＝2,500円。10％引き（−250円）すると売価2,250円。利益は「売価 − 原価2,000円」！",
+    stem: "原価2,000円の商品に25％の利益を見込んで定価をつけたが、定価の10％引きで販売した。このときの<u>利益</u>はいくらか。",
+    extra: "",
+    options: ["200円", "250円", "300円", "350円"],
+    answer: 1,
+    explanation: "<strong>正答：2（250円）</strong><br>① 2,000の25％（1/4）＝500円 → 定価＝<code>2,500円</code><br>② 2,500の10％＝250円引き → 売価＝<code>2,250円</code><br>③ 利益＝<code>2,250 − 2,000 ＝ 250円</code>！（最後に原価を引くのを忘れずに！）"
+  },
+  {
+    id: 3, theme: "T1", step: 3, stepLabel: "Step 3 本番", topic: "割合・利益算（定価の逆算）",
+    hint1: "まず「いくらで売りたいか（売価）」を出そう！2,400円の10％は240円、20％は480円。",
+    hint2: "売価2,880円は「定価の20％引き＝ケーキ5コのうち4コ分」。2,880÷4＝720円が1コ分 → 5コ分（定価）は？",
+    stem: "原価2,400円の商品に、定価の20％引きで売っても原価の20％の利益が出るように定価をつけた。この商品の<u>定価</u>はいくらか。",
+    extra: "",
+    options: ["3,200円", "3,400円", "3,600円", "3,800円"],
+    answer: 2,
+    explanation: "<strong>正答：3（3,600円）</strong><br>① 売価＝2,400 ＋ 480（20％）＝<code>2,880円</code><br>② 20％引きは5等分の<strong>4コ分</strong>。1コ分＝<code>2,880 ÷ 4 ＝ 720円</code><br>③ 定価（5コ分）＝<code>720 × 5 ＝ 3,600円</code>！ケーキ割りで小数割り算ゼロ！"
+  },
+
+  // T2: 増減率の連続変化
+  {
+    id: 4, theme: "T2", step: 1, stepLabel: "Step 1 超入門", topic: "連続増減率（100スタート）",
+    hint1: "最初の年を「100」と置こう！1年目に20％増えると「120」になる。",
+    hint2: "120の10％＝12、だから20％＝24。120 − 24 ＝ いくつ？（100より何％減った？）",
+    stem: "ある施設の来館者数は、1年目に20％増加し、2年目に20％減少した。2年目の来館者数は最初の年と比べてどう変化したか。",
+    extra: "",
+    options: ["増減なし（同じ）", "2％減少した", "4％減少した", "4％増加した"],
+    answer: 2,
+    explanation: "<strong>正答：3（4％減少した）</strong><br>最初＝<code>100</code> → 1年目(＋20％)＝<code>120</code> → 2年目(−20％＝−24)＝<code>96</code>。<br>100から96なので<strong>4％減少</strong>！「＋20％と−20％は相殺されない」を体感！"
+  },
+  {
+    id: 5, theme: "T2", step: 2, stepLabel: "Step 2 基礎", topic: "連続増減率（増＋増のワナ）",
+    hint1: "最初を「100」と置くと、1年目（＋20％）は「120」。単純に20＋10＝30にしてはいけない！",
+    hint2: "120の10％はゼロを1個消して「12」。120 ＋ 12 ＝ いくつ？",
+    stem: "ある商品の出荷量は、1年目に前年比20％増加した後、2年目にさらに前年比10％増加した。2年目の出荷量は最初の年と比べて何％増加したか。",
+    extra: "",
+    options: ["30％増加した", "32％増加した", "35％増加した", "28％増加した"],
+    answer: 1,
+    explanation: "<strong>正答：2（32％増加した）</strong><br>最初＝<code>100</code> → 1年目＝<code>120</code> → 2年目(120＋12)＝<code>132</code>。<br>100→132なので<strong>32％増加</strong>！（20＋10＝30％のワナ回避！）"
+  },
+  {
+    id: 6, theme: "T2", step: 3, stepLabel: "Step 3 本番", topic: "連続増減率（元に戻るパターン）",
+    hint1: "最初を「100」と置くと、1年目（−20％）は「80」。",
+    hint2: "25％は「ちょうど4分の1」！80の4分の1＝20を足すと、80 ＋ 20 ＝ ？",
+    stem: "ある施設の売上が、1年目に前年比20％減少した後、2年目に前年比25％増加した。2年目の売上は最初の年と比べてどう変化したか。",
+    extra: "",
+    options: ["増減なし（同じ）", "5％増加した", "5％減少した", "4％減少した"],
+    answer: 0,
+    explanation: "<strong>正答：1（増減なし）</strong><br>最初＝<code>100</code> → 1年目(−20％)＝<code>80</code> → 2年目(＋25％＝＋20)＝<code>100</code>！<br>ピタッと元に戻る超頻出パターン！100スタートなら一瞬で見抜けます！"
+  },
+
+  // T3: 割合カウント
+  {
+    id: 7, theme: "T3", step: 1, stepLabel: "Step 1 超入門", topic: "割合判定（60％「超」の境界）",
+    hint1: "各行の「総数」の0を1個消して×6し、右の「該当数」と比べよう！（✏️メモの透過が超便利）",
+    hint2: "Bは200→20×6＝120でちょうど60％！「超えている」にちょうど120は含まれる？含まれない？",
+    stem: "下の表のA〜Dのうち、割合（該当数÷総数）が<u>60％を超えている</u>ものはいくつあるか。",
+    extra: `<table class="q-table">
+      <thead><tr><th>項目</th><th>総数</th><th>該当数</th></tr></thead>
+      <tbody>
+        <tr><td>A</td><td>100</td><td>65</td></tr>
+        <tr><td>B</td><td>200</td><td>120</td></tr>
+        <tr><td>C</td><td>300</td><td>170</td></tr>
+        <tr><td>D</td><td>500</td><td>320</td></tr>
+      </tbody>
+    </table>`,
+    options: ["1つ", "2つ", "3つ", "4つ"],
+    answer: 1,
+    explanation: "<strong>正答：2（2つ：A・D）</strong><br>・A：10×6＝60 ＜ 65（○）<br>・B：20×6＝120 ＝ 120（ちょうど60％なので「超」は<strong>×</strong>！）<br>・C：30×6＝180 ＞ 170（×）<br>・D：50×6＝300 ＜ 320（○）"
+  },
+  {
+    id: 8, theme: "T3", step: 2, stepLabel: "Step 2 基礎", topic: "割合判定（60％「以上」の境界）",
+    hint1: "配布数の0を1個消して×6し、回収数と比べよう！",
+    hint2: "今回は「60％以上」なので、ちょうど60％の地区も「○（カウントする）」になるよ！",
+    stem: "下の表の5地区のうち、回収率（回収数÷配布数）が<u>60％以上</u>の地区はいくつあるか。",
+    extra: `<table class="q-table">
+      <thead><tr><th>地区</th><th>配布数</th><th>回収数</th></tr></thead>
+      <tbody>
+        <tr><td>甲地区</td><td>300</td><td>180</td></tr>
+        <tr><td>乙地区</td><td>400</td><td>235</td></tr>
+        <tr><td>丙地区</td><td>500</td><td>310</td></tr>
+        <tr><td>丁地区</td><td>600</td><td>350</td></tr>
+        <tr><td>戊地区</td><td>200</td><td>125</td></tr>
+      </tbody>
+    </table>`,
+    options: ["2地区", "3地区", "4地区", "5地区"],
+    answer: 1,
+    explanation: "<strong>正答：2（3地区：甲・丙・戊）</strong><br>・甲：30×6＝180 ＝ 180（「以上」なので<strong>○</strong>！）<br>・乙：40×6＝240 ＞ 235（×）<br>・丙：50×6＝300 ＜ 310（○）<br>・丁：60×6＝360 ＞ 350（×）<br>・戊：20×6＝120 ＜ 125（○）"
+  },
+  {
+    id: 9, theme: "T3", step: 3, stepLabel: "Step 3 本番", topic: "割合判定（70％「超」カウント）",
+    hint1: "耕地面積の0を1個消して×7しよう！（20×7＝140、30×7＝210…）",
+    hint2: "A市は20×7＝140でちょうど70％。「超えている」はちょうどを含まない（×）ので注意！",
+    stem: "下の表の5市町村のうち、農地集積率（集積面積÷耕地面積）が<u>70％を超えている</u>市町村はいくつあるか。",
+    extra: `<table class="q-table">
+      <thead><tr><th>市町村</th><th>耕地 (ha)</th><th>集積 (ha)</th></tr></thead>
+      <tbody>
+        <tr><td>A市</td><td>200</td><td>140</td></tr>
+        <tr><td>B市</td><td>300</td><td>220</td></tr>
+        <tr><td>C町</td><td>400</td><td>275</td></tr>
+        <tr><td>D町</td><td>500</td><td>360</td></tr>
+        <tr><td>E村</td><td>1,000</td><td>710</td></tr>
+      </tbody>
+    </table>`,
+    options: ["2つ", "3つ", "4つ", "5つ"],
+    answer: 1,
+    explanation: "<strong>正答：2（3つ：B市・D町・E村）</strong><br>・A市：20×7＝140 ＝ 140（「超」なので<strong>×</strong>！）<br>・B市：30×7＝210 ＜ 220（○）<br>・C町：40×7＝280 ＞ 275（×）<br>・D町：50×7＝350 ＜ 360（○）<br>・E村：100×7＝700 ＜ 710（○）"
+  },
+
+  // T4: 集合・ベン図
+  {
+    id: 10, theme: "T4", step: 1, stepLabel: "Step 1 超入門", topic: "集合（基本の2ステップ）",
+    hint1: "まず「どちらか一方でも好き」な人数を出す：全体40 − なし5 ＝ 35人。",
+    hint2: "コーヒー25 ＋ 紅茶20 ＝ 45人。35人より何人はみ出している？（はみ出し分＝両方好き！）",
+    stem: "40人のうち、コーヒーが好きな人が25人、紅茶が好きな人が20人、どちらも好きでない人が5人いる。コーヒーと紅茶の<u>両方が好きな人</u>は何人か。",
+    extra: "",
+    options: ["5人", "8人", "10人", "15人"],
+    answer: 2,
+    explanation: "<strong>正答：3（10人）</strong><br>① どちらか好き＝<code>40 − 5 ＝ 35人</code><br>② 両方好き＝<code>25 ＋ 20 − 35 ＝ 10人</code>。<br>4マス検算：コのみ15＋両方10＋紅のみ10＋なし5＝40人 OK！"
+  },
+  {
+    id: 11, theme: "T4", step: 2, stepLabel: "Step 2 基礎", topic: "集合（Q17ワナ完全リベンジ）",
+    hint1: "35＋25＝60になっても焦らない！必ず「全体60 − なし12 ＝ 48人」を最初に出そう！",
+    hint2: "A誌35 ＋ B誌25 ＝ 60人。48人より何人はみ出してる？（60 − 48 ＝ ？）",
+    stem: "60人のうち、A誌を読む人が35人、B誌を読む人が25人、どちらも読まない人が12人いる。A誌とB誌の<u>両方を読む人</u>は何人か。",
+    extra: "",
+    options: ["0人", "8人", "12人", "15人"],
+    answer: 2,
+    explanation: "<strong>正答：3（12人）</strong><br>① どちらか読む＝<code>60 − 12 ＝ 48人</code><br>② 両方読む＝<code>35 ＋ 25 − 48 ＝ 12人</code>！<br>※35＋25＝全体60になるときに「0人」と選ぶワナを完全撃破！"
+  },
+  {
+    id: 12, theme: "T4", step: 3, stepLabel: "Step 3 本番", topic: "集合（片方だけを求める）",
+    hint1: "まずはいつも通り「両方持つ人」を出そう！どちらか＝50−6＝44人 → 両方＝32＋26−44＝14人。",
+    hint2: "車を持つ人32人のうち14人は自転車も持っている。「車だけ」の人は 32 − 14 ＝ ？",
+    stem: "50人のうち、車を持つ人が32人、自転車を持つ人が26人、どちらも持たない人が6人いる。<u>車だけ</u>を持つ人（自転車は持たない人）は何人か。",
+    extra: "",
+    options: ["12人", "14人", "18人", "20人"],
+    answer: 2,
+    explanation: "<strong>正答：3（18人）</strong><br>① どちらか持つ＝<code>50 − 6 ＝ 44人</code> → 両方＝<code>32 ＋ 26 − 44 ＝ 14人</code><br>② 車だけ＝<code>32 − 14 ＝ 18人</code>！（4マス検算：車だけ18＋両方14＋自だけ12＋なし6＝50人 OK！）"
+  },
+
+  // T5: 加重平均
+  {
+    id: 13, theme: "T5", step: 1, stepLabel: "Step 1 超入門", topic: "加重平均（人数シーソー）",
+    hint1: "男子15人(60点)の方が女子5人(80点)より3倍多い！だから真ん中の70点より必ず60点寄りになるよ！",
+    hint2: "男子合計 15×60＝900点、女子合計 5×80＝400点。合計1,300点 ÷ 全員20人 ＝ ？",
+    stem: "男子15人、女子5人の計20人のクラスでテストを行った。平均点は男子が60点、女子が80点だった。クラス全体の平均点は何点か。",
+    extra: "",
+    options: ["65点", "68点", "70点", "75点"],
+    answer: 0,
+    explanation: "<strong>正答：1（65点）</strong><br>男子合計<code>15×60＝900</code>、女子合計<code>5×80＝400</code> → 合計<code>1,300 ÷ 20人 ＝ 65点</code>！<br>人数が多い男子（60点）の方にグッと傾くのがポイント！"
+  },
+  {
+    id: 14, theme: "T5", step: 2, stepLabel: "Step 2 基礎", topic: "加重平均（Q20完全リベンジ）",
+    hint1: "A班(6人・80点)の方がB班(4人・70点)より多い → 75点より大きい（76か77）に即絞り込み！",
+    hint2: "A班合計 6×80＝480点、B班合計 4×70＝280点。合計760点 ÷ 10人 ＝ ？",
+    stem: "A班6人、B班4人の計10人でテストを受けた。平均点はA班が80点、B班が70点だった。10人全員の平均点は何点か。",
+    extra: "",
+    options: ["74点", "75点", "76点", "77点"],
+    answer: 2,
+    explanation: "<strong>正答：3（76点）</strong><br>A班合計<code>480</code>＋B班合計<code>280</code>＝<code>760点</code> → <code>760 ÷ 10人 ＝ 76点</code>！<br>「75点」のワナをシーソー感覚で秒殺！"
+  },
+  {
+    id: 15, theme: "T5", step: 3, stepLabel: "Step 3 本番", topic: "加重平均（逆算パターン）",
+    hint1: "まず「20人全員の合計点」と「男子12人の合計点」をそれぞれかけ算で出そう！",
+    hint2: "全員合計 20×75＝1,500点、男子合計 12×71＝852点。引き算して残った「648点」を女子8人で割ると？",
+    stem: "20人のクラスのテスト平均点が75点だった。このうち男子12人の平均点が71点のとき、残りの女子8人の平均点は何点か。",
+    extra: "",
+    options: ["78点", "79点", "80点", "81点"],
+    answer: 3,
+    explanation: "<strong>正答：4（81点）</strong><br>① 全体合計＝<code>20×75＝1,500点</code><br>② 男子合計＝<code>12×71＝852点</code><br>③ 女子合計＝<code>1,500 − 852 ＝ 648点</code> → <code>648 ÷ 8人 ＝ 81点</code>！"
+  },
+
+  // T6: 誤字四字熟語
+  {
+    id: 16, theme: "T6", step: 1, stepLabel: "Step 1 超入門", topic: "四字熟語（絶体絶命）",
+    hint1: "「ぜったい」を普段よく使う「絶対」と間違える超定番ワナ！",
+    hint2: "「体（からだ）も命（いのち）も絶たれるほどの大ピンチ」→ どの漢字？",
+    stem: "「逃げ道がないほど追い詰められた状況」を表す四字熟語として、漢字表記が<u>正しいもの</u>はどれか。",
+    extra: "",
+    options: ["絶体絶命", "絶対絶命", "絶体絶名", "絶対絶名"],
+    answer: 0,
+    explanation: "<strong>正答：1（絶体絶命）</strong><br>「体」も「命」も絶たれる大ピンチなので<strong>絶「体」絶命</strong>！「絶対」に引っかからない！"
+  },
+  {
+    id: 17, theme: "T6", step: 2, stepLabel: "Step 2 基礎", topic: "四字熟語（4大誤字チェック）",
+    hint1: "「千歳」「錯語」「直乳」はすべて変な漢字が混ざっているよ！",
+    hint2: "「髪の毛1本分の差で危険を免れる」→ 危機一「髪」が正解！",
+    stem: "次の四字熟語のうち、漢字表記が<u>正しいもの</u>はどれか。",
+    extra: "",
+    options: ["千歳一遇", "試行錯語", "危機一髪", "単刀直乳"],
+    answer: 2,
+    explanation: "<strong>正答：3（危機一髪）</strong><br>・1×「千<strong>載</strong>一遇」（千年の記載）<br>・2×「試行錯<strong>誤</strong>」（誤りを直す）<br>・4×「単刀直<strong>入</strong>」（すぐ本題に入る）"
+  },
+  {
+    id: 18, theme: "T6", step: 3, stepLabel: "Step 3 本番", topic: "四字熟語（Q32完全リベンジ）",
+    hint1: "「千載一遇」「試行錯誤」「公明正大」は全部正しいか1文字ずつ見てみよう！",
+    hint2: "「心から心へ伝える」だから、最後は「真」ではなく「心」！",
+    stem: "次の四字熟語のうち、漢字表記が<u>誤っているもの</u>はどれか。",
+    extra: "",
+    options: [
+      "千載一遇（めったにない好機）",
+      "試行錯誤（試しながら誤りを直すこと）",
+      "以心伝真（言葉に出さず心で通じ合うこと）",
+      "公明正大（隠し事がなく公正なこと）"
+    ],
+    answer: 2,
+    explanation: "<strong>正答：3（以心伝真 → 正しくは以心伝心）</strong><br>心から「心」へ伝えるので<strong>以心伝「心」</strong>！1・2・4はすべて正しい表記です。"
+  },
+
+  // T7: 英語前置詞
+  {
+    id: 19, theme: "T7", step: 1, stepLabel: "Step 1 超入門", topic: "英語前置詞（時刻＝点）",
+    hint1: "「9:00 a.m.」は時計の針で刺すピンポイントの「1点」！",
+    hint2: "点＝at、カレンダー1マス＝on、大きな箱＝in。",
+    stem: "次の英文の空欄に入る最も適切な前置詞はどれか。",
+    extra: `<div class="q-quote">The exam begins （　　） 9:00 a.m.</div>`,
+    options: ["at", "on", "in", "to"],
+    answer: 0,
+    explanation: "<strong>正答：1（at）</strong><br>時刻（9:00 a.m.）は針で刺す<strong>1点</strong>なので <strong>at</strong>！"
+  },
+  {
+    id: 20, theme: "T7", step: 2, stepLabel: "Step 2 基礎", topic: "英語前置詞（曜日＝1マス）",
+    hint1: "「Sunday（日曜日）」はカレンダーの1マスの上にポン！",
+    hint2: "曜日・特定の日（Monday, January 17など）はすべて「on」！",
+    stem: "次の英文の空欄に入る最も適切な前置詞はどれか。",
+    extra: `<div class="q-quote">The test will be held （　　） Sunday.</div>`,
+    options: ["at", "on", "in", "for"],
+    answer: 1,
+    explanation: "<strong>正答：2（on）</strong><br>曜日（Sunday）はカレンダーの<strong>1マス</strong>の上なので <strong>on</strong>！"
+  },
+  {
+    id: 21, theme: "T7", step: 3, stepLabel: "Step 3 本番", topic: "英語前置詞（at/on/in 総仕上げ）",
+    hint1: "（ア）January 17＝特定の日（1マス）、（イ）10:45 a.m.＝時刻（1点）、（ウ）2027＝年（大きな箱）！",
+    hint2: "1マス＝on、1点＝at、大きな箱＝in の順に並べると？",
+    stem: "次の英文の空欄（ ア ）〜（ ウ ）に入る前置詞の組合せとして、正しいものはどれか。",
+    extra: `<div class="q-quote">The exam is （ ア ） January 17, starting （ イ ） 10:45 a.m. （ ウ ） 2027.</div>`,
+    options: [
+      "ア：in　イ：at　ウ：on",
+      "ア：on　イ：at　ウ：in",
+      "ア：at　イ：on　ウ：in",
+      "ア：on　イ：in　ウ：at"
+    ],
+    answer: 1,
+    explanation: "<strong>正答：2（on / at / in）</strong><br>・特定の日（January 17）＝<strong>on</strong>（1マス）<br>・時刻（10:45 a.m.）＝<strong>at</strong>（1点）<br>・年（2027）＝<strong>in</strong>（大きな箱）<br>まさに本番1次試験の日時そのままの英文で3つ完全マスター！"
+  }
+];
+
+const Q_BY_ID = Object.fromEntries(QUESTIONS.map(q => [q.id, q]));
+
+// ===== Persistent Store =====
+function todayKey() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+}
+function defaultStore() {
+  return {
+    mastered: {},
+    wrongStock: {},
+    starred: {},
+    todayDate: todayKey(),
+    todayCount: 0,
+    prefs: { fontLg: false },
+    session: null
+  };
+}
+let store = loadStore();
+function loadStore() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return defaultStore();
+    const merged = Object.assign(defaultStore(), JSON.parse(raw));
+    if (merged.todayDate !== todayKey()) { merged.todayDate = todayKey(); merged.todayCount = 0; }
+    return merged;
+  } catch (e) { return defaultStore(); }
+}
+function saveStore() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (e) {}
+}
+
+let session = null;
+let pendingThemeKey = null;
+let timer = null;
+let toastTimer = null;
+let hintStage = 0;
+
+// Scratchpad
+const memoStrokesByQ = {};
+let memoOpen = false, memoOverlay = false, memoTool = "black", drawing = false, curStroke = null;
+
+const $ = id => document.getElementById(id);
+const memoCanvas = $("memoCanvas");
+const memoCanvasWrap = $("memoCanvasWrap");
+const ctx = memoCanvas.getContext("2d");
+
+function showToast(msg) {
+  const el = $("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 1900);
+}
+function fmtTime(s) { return `${String(Math.floor(s/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`; }
+
+function getRevengeIds() {
+  const ids = new Set([...Object.keys(store.wrongStock).map(Number), ...Object.keys(store.starred).map(Number)]);
+  return QUESTIONS.map(q => q.id).filter(id => ids.has(id));
+}
+
+function buildProgressReport() {
+  const mCnt = Object.keys(store.mastered).length;
+  const wIds = Object.keys(store.wrongStock).map(Number).sort((a,b)=>a-b);
+  const sIds = Object.keys(store.starred).map(Number).sort((a,b)=>a-b);
+  const lines = [
+    `【残り7弱点・超入門ドリル21問 進捗レポート】`,
+    `総合習得：${mCnt} / 21問（${Math.round(mCnt/21*100)}%）｜今日解いた数：${store.todayCount}問`,
+    ``,
+    `■ テーマ別状況`
+  ];
+  THEME_ORDER.forEach(tk => {
+    const th = THEMES[tk];
+    const tqs = QUESTIONS.filter(q => q.theme === tk);
+    const tm = tqs.filter(q => store.mastered[q.id]).length;
+    const mark = tm === 3 ? "✅完了" : `${tm}/3問`;
+    lines.push(`- ${th.title}：${mark}`);
+  });
+  if (wIds.length) {
+    lines.push(``, `■ ❌ まだ間違えている問題（${wIds.length}問）`);
+    wIds.forEach(id => { const q = Q_BY_ID[id]; lines.push(`- 問${id} [${q.stepLabel}] ${q.topic}`); });
+  }
+  if (sIds.length) {
+    lines.push(``, `■ ★ 苦手マーク（${sIds.length}問）`);
+    sIds.forEach(id => { const q = Q_BY_ID[id]; lines.push(`- 問${id} [${q.stepLabel}] ${q.topic}`); });
+  }
+  return lines.join("\n");
+}
+
+function copyTextWithFallback(txt, okMsg) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(() => showToast(okMsg)).catch(() => fallbackCopy(txt, okMsg));
+  } else {
+    fallbackCopy(txt, okMsg);
+  }
+}
+function fallbackCopy(txt, okMsg) {
+  const ta = $("backupTa");
+  ta.classList.remove("hidden");
+  ta.value = txt;
+  ta.select();
+  try { document.execCommand("copy"); showToast(okMsg); }
+  catch (e) { showToast("下の枠を全選択してコピーしてください"); }
+}
+
+// ===== HOME =====
+function renderHome() {
+  closeMemo();
+  clearInterval(timer);
+  document.body.classList.remove("in-drill");
+  $("homeScreen").classList.remove("hidden");
+  $("lessonScreen").classList.add("hidden");
+  $("drillScreen").classList.add("hidden");
+  $("resultScreen").classList.add("hidden");
+  $("hdrHome").classList.remove("hidden");
+  $("hdrDrill").classList.add("hidden");
+  $("topProgTrack").classList.add("hidden");
+  $("bottomBar").classList.add("hidden");
+
+  const isLg = !!(store.prefs && store.prefs.fontLg);
+  document.documentElement.classList.toggle("font-lg", isLg);
+  $("fontSizeBtn").classList.toggle("active", isLg);
+  $("fontSizeBtn").textContent = isLg ? "文字:大" : "文字:標準";
+
+  const mCnt = Object.keys(store.mastered).length;
+  const pct = Math.round((mCnt / QUESTIONS.length) * 100);
+  $("heroMastered").textContent = mCnt;
+  $("heroPct").textContent = pct;
+  $("heroBarFill").style.width = pct + "%";
+  $("heroToday").textContent = `今日 ${store.todayCount}問`;
+
+  if (store.session && store.session.qIds && store.session.qIds.length > 0) {
+    const s = store.session;
+    $("resumeCard").classList.remove("hidden");
+    $("resumeMeta").textContent = `${s.title}｜${s.idx + 1} / ${s.qIds.length}問目`;
+    $("resumeTime").textContent = s.savedAt || "";
+  } else {
+    $("resumeCard").classList.add("hidden");
+  }
+
+  const revIds = getRevengeIds();
+  if (revIds.length > 0) {
+    $("revengeCard").classList.remove("hidden");
+    $("revengeCount").textContent = `${revIds.length}問`;
+    $("revengeSub").textContent = `❌ 間違い ${Object.keys(store.wrongStock).length}問 ／ ★ 苦手 ${Object.keys(store.starred).length}問`;
+  } else {
+    $("revengeCard").classList.add("hidden");
+  }
+
+  $("topicListPct").innerHTML = "";
+  $("topicListFix").innerHTML = "";
+  THEME_ORDER.forEach(tk => {
+    const th = THEMES[tk];
+    const tqs = QUESTIONS.filter(q => q.theme === tk);
+    const tm = tqs.filter(q => store.mastered[q.id]).length;
+    const pPct = Math.round((tm / tqs.length) * 100);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "topic-item";
+    btn.innerHTML = `
+      <div class="topic-top">
+        <span class="topic-name">${th.title}</span>
+        <span class="topic-badge ${tm === 3 ? "done" : ""}">${tm === 3 ? "✅ 撃破済" : "図解＋3問"}</span>
+      </div>
+      <div class="topic-hook">${th.hook}</div>
+      <div class="part-prog-row">
+        <div class="part-bar"><div class="part-bar-fill" style="width:${pPct}%"></div></div>
+        <span class="part-prog-txt">${tm}/3 習得</span>
+      </div>
+    `;
+    btn.onclick = () => openLesson(tk);
+    (th.group === "pct" ? $("topicListPct") : $("topicListFix")).appendChild(btn);
+  });
+
+  window.scrollTo({ top: 0 });
+}
+
+// ===== VISUAL LESSON INTRO =====
+function openLesson(themeKey) {
+  pendingThemeKey = themeKey;
+  const th = THEMES[themeKey];
+  $("homeScreen").classList.add("hidden");
+  $("lessonScreen").classList.remove("hidden");
+  $("lessonKicker").textContent = "📖 まず15秒だけ図解を見る！";
+  $("lessonTitle").textContent = th.title;
+  $("lessonSvg").innerHTML = th.svg;
+  $("lessonRule").innerHTML = th.rule;
+  window.scrollTo({ top: 0 });
+}
+
+// ===== SESSION =====
+function persistSession() {
+  if (!session) return;
+  const now = new Date();
+  session.savedAt = `${now.getMonth()+1}/${now.getDate()} ${String(now.getHours()).padStart(2,"0")}:${String(now.getMinutes()).padStart(2,"0")}`;
+  store.session = session;
+  saveStore();
+}
+
+function startSession(sessObj) {
+  session = sessObj;
+  persistSession();
+  document.body.classList.add("in-drill");
+  $("homeScreen").classList.add("hidden");
+  $("lessonScreen").classList.add("hidden");
+  $("resultScreen").classList.add("hidden");
+  $("drillScreen").classList.remove("hidden");
+  $("hdrHome").classList.add("hidden");
+  $("hdrDrill").classList.remove("hidden");
+  $("topProgTrack").classList.remove("hidden");
+  $("bottomBar").classList.remove("hidden");
+
+  clearInterval(timer);
+  $("hdrTimer").textContent = fmtTime(session.sec);
+  timer = setInterval(() => {
+    session.sec++;
+    $("hdrTimer").textContent = fmtTime(session.sec);
+    if (session.sec % 10 === 0) persistSession();
+  }, 1000);
+
+  renderQuestion();
+  window.scrollTo({ top: 0 });
+}
+
+function currentQ() { return Q_BY_ID[session.qIds[session.idx]]; }
+
+function renderQuestion() {
+  const q = currentQ();
+  const th = THEMES[q.theme];
+  const total = session.qIds.length;
+
+  $("hdrProg").textContent = `${session.idx + 1} / ${total}`;
+  $("topProgFill").style.width = `${Math.round(((session.idx + 1) / total) * 100)}%`;
+
+  if (session.streak >= 2) {
+    $("streakPill").textContent = `🔥${session.streak}`;
+    $("streakPill").classList.remove("hidden");
+  } else {
+    $("streakPill").classList.add("hidden");
+  }
+
+  const sb = $("qStepBadge");
+  sb.textContent = q.stepLabel;
+  sb.className = "tag-step step-" + q.step;
+  $("qTopic").textContent = q.topic;
+
+  const isStar = !!store.starred[q.id];
+  $("starBtn").classList.toggle("starred", isStar);
+  $("starBtn").textContent = isStar ? "★ 苦手済" : "☆ 苦手";
+
+  // Collapsible inline visual SVG guide
+  $("inlineGuideBox").classList.add("hidden");
+  $("inlineGuideBox").innerHTML = th.svg;
+  $("inlineGuideArrow").textContent = "▼";
+
+  // 2-stage hint reset
+  hintStage = 0;
+  $("hintBox").classList.add("hidden");
+  $("hintBtn").classList.remove("active");
+
+  $("qStem").innerHTML = q.stem;
+  $("qExtra").innerHTML = q.extra || "";
+
+  const hasMemo = (memoStrokesByQ[q.id] && memoStrokesByQ[q.id].length > 0);
+  $("memoBtn").classList.toggle("has-memo", !!hasMemo);
+  if (memoOpen) redrawMemo();
+
+  const ua = session.answers[q.id];
+  const locked = (ua !== undefined);
+
+  const optsWrap = $("optionsList");
+  optsWrap.innerHTML = "";
+  q.options.forEach((opt, i) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "opt-item";
+    if (locked) {
+      btn.disabled = true;
+      if (i === q.answer) btn.classList.add("correct-ans");
+      else if (i === ua) btn.classList.add("wrong-ans");
+    }
+    btn.innerHTML = `<span class="opt-num">${i + 1}</span><span>${opt}</span>`;
+    btn.onclick = () => selectOption(i);
+    optsWrap.appendChild(btn);
+  });
+
+  const fb = $("instantFb");
+  if (locked) {
+    const isOk = (ua === q.answer);
+    fb.className = "instant-fb " + (isOk ? "ok" : "ng");
+    fb.innerHTML = `<div class="fb-head"><span>${isOk ? "⭕ 正解！バッチリ！" : "❌ 惜しい！（正答：選択肢 " + (q.answer + 1) + "）"}</span></div><div>${q.explanation}</div>`;
+    fb.classList.remove("hidden");
+  } else {
+    fb.classList.add("hidden");
+  }
+
+  $("prevBtn").disabled = (session.idx === 0);
+  const isLast = (session.idx === total - 1);
+  $("nextBtn").classList.toggle("hidden", isLast);
+  $("finishBtn").classList.toggle("hidden", !isLast);
+  $("nextBtn").classList.toggle("pulse", locked && !isLast);
+  $("finishBtn").classList.toggle("pulse", locked && isLast);
+}
+
+function renderHint() {
+  const q = currentQ();
+  const hb = $("hintBox");
+  if (hintStage === 0) {
+    hb.classList.add("hidden");
+    $("hintBtn").classList.remove("active");
+    return;
+  }
+  hb.classList.remove("hidden");
+  $("hintBtn").classList.add("active");
+  if (hintStage === 1) {
+    hb.innerHTML = `<div><strong>💡 ヒント①（最初の一手）：</strong>${q.hint1}</div>
+      <button class="hint-more-btn" id="hintMoreBtn" type="button">もう少し詳しいヒント②を見る</button>`;
+    $("hintMoreBtn").onclick = () => { hintStage = 2; renderHint(); };
+  } else {
+    hb.innerHTML = `<div><strong>💡 ヒント①：</strong>${q.hint1}</div>
+      <div style="margin-top:0.45rem; padding-top:0.45rem; border-top:1px dashed #93c5fd;"><strong>🔑 ヒント②（計算の式）：</strong>${q.hint2}</div>`;
+  }
+}
+
+function selectOption(optIdx) {
+  const q = currentQ();
+  const already = (session.answers[q.id] !== undefined);
+  session.answers[q.id] = optIdx;
+  const isOk = (optIdx === q.answer);
+
+  if (!already) {
+    if (store.todayDate !== todayKey()) { store.todayDate = todayKey(); store.todayCount = 0; }
+    store.todayCount++;
+  }
+  if (isOk) {
+    session.streak = (session.streak || 0) + 1;
+    store.mastered[q.id] = true;
+    if (store.wrongStock[q.id]) {
+      delete store.wrongStock[q.id];
+      showToast("✨ リベンジ達成！ストック解除");
+    }
+  } else {
+    session.streak = 0;
+    store.wrongStock[q.id] = true;
+    delete store.mastered[q.id];
+  }
+  persistSession();
+  renderQuestion();
+  setTimeout(() => $("instantFb").scrollIntoView({ behavior: "smooth", block: "nearest" }), 60);
+}
+
+// ===== RESULT =====
+function showResult() {
+  closeMemo();
+  clearInterval(timer);
+  const finished = session;
+  store.session = null;
+  saveStore();
+
+  document.body.classList.remove("in-drill");
+  $("drillScreen").classList.add("hidden");
+  $("hdrDrill").classList.add("hidden");
+  $("topProgTrack").classList.add("hidden");
+  $("bottomBar").classList.add("hidden");
+  $("hdrHome").classList.remove("hidden");
+  $("resultScreen").classList.remove("hidden");
+
+  const qs = finished.qIds.map(id => Q_BY_ID[id]);
+  let ok = 0;
+  qs.forEach(q => { if (finished.answers[q.id] === q.answer) ok++; });
+  const pct = Math.round((ok / qs.length) * 100);
+
+  $("resTitle").textContent = finished.title;
+  $("scoreBig").textContent = `${ok} / ${qs.length} 問（${pct}%）`;
+  $("scoreSub").textContent = `所要時間 ${fmtTime(finished.sec)} ・ 1問平均 ${Math.max(1, Math.round(finished.sec/qs.length))}秒`;
+
+  const wrongIds = qs.filter(q => finished.answers[q.id] !== q.answer).map(q => q.id);
+  const rwBtn = $("retryWrongBtn");
+  rwBtn.classList.toggle("hidden", wrongIds.length === 0);
+  if (wrongIds.length > 0) {
+    rwBtn.textContent = `🔥 間違えた ${wrongIds.length} 問だけ即リベンジ`;
+    rwBtn.onclick = () => startSession({ title: "🔥 間違えた問題リベンジ", qIds: wrongIds, idx: 0, answers: {}, sec: 0, streak: 0 });
+  }
+  $("retrySameBtn").onclick = () => startSession({ title: finished.title, qIds: finished.qIds.slice(), idx: 0, answers: {}, sec: 0, streak: 0 });
+
+  const list = $("reviewList");
+  list.innerHTML = "";
+  qs.forEach(q => {
+    const ua = finished.answers[q.id];
+    const isOk = ua === q.answer;
+    const div = document.createElement("div");
+    div.className = "review-item " + (isOk ? "ok" : "ng");
+    div.innerHTML = `
+      <div style="display:flex; justify-content:space-between; gap:0.4rem; margin-bottom:0.35rem; flex-wrap:wrap;">
+        <span class="tag-step step-${q.step}">${q.stepLabel}｜${q.topic}</span>
+        <strong style="color:${isOk ? "var(--success)" : "var(--danger)"}; font-size:0.86rem;">${isOk ? "⭕ 正解" : "❌ 不正解"}（正答：${q.answer+1}）</strong>
+      </div>
+      <div style="font-weight:700; font-size:0.94rem; margin-bottom:0.35rem;">${q.stem}</div>
+      ${q.extra || ""}
+      <div class="exp-box">${q.explanation}</div>
+    `;
+    list.appendChild(div);
+  });
+  window.scrollTo({ top: 0 });
+}
+
+// ===== MAP SHEET =====
+function openMapSheet() {
+  const grid = $("mapGrid");
+  grid.innerHTML = "";
+  session.qIds.forEach((id, i) => {
+    const q = Q_BY_ID[id];
+    const ua = session.answers[id];
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "map-dot" + (i === session.idx ? " cur" : "");
+    if (ua !== undefined) b.classList.add(ua === q.answer ? "ok" : "ng");
+    if (store.starred[id]) b.classList.add("starred");
+    b.textContent = i + 1;
+    b.onclick = () => { session.idx = i; persistSession(); $("mapSheet").classList.add("hidden"); renderQuestion(); window.scrollTo({ top: 0 }); };
+    grid.appendChild(b);
+  });
+  $("mapSheet").classList.remove("hidden");
+}
+
+// ===== SCRATCHPAD =====
+function resizeMemoCanvas() {
+  const rect = memoCanvasWrap.getBoundingClientRect();
+  if (!rect.width || !rect.height) return;
+  const dpr = Math.min(window.devicePixelRatio || 1, 3);
+  memoCanvas.width = Math.round(rect.width * dpr);
+  memoCanvas.height = Math.round(rect.height * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  redrawMemo();
+}
+function redrawMemo() {
+  const rect = memoCanvasWrap.getBoundingClientRect();
+  ctx.clearRect(0, 0, rect.width, rect.height);
+  if (!session) return;
+  const strokes = memoStrokesByQ[currentQ().id] || [];
+  $("memoWatermark").style.opacity = strokes.length > 0 ? "0" : "1";
+  strokes.forEach(s => {
+    if (!s.pts.length) return;
+    ctx.save();
+    ctx.lineCap = "round"; ctx.lineJoin = "round";
+    if (s.tool === "eraser") {
+      ctx.globalCompositeOperation = "destination-out";
+      ctx.lineWidth = 22 * Math.max(1, window.innerWidth / 402);
+      ctx.strokeStyle = "rgba(0,0,0,1)";
+    } else {
+      ctx.globalCompositeOperation = "source-over";
+      ctx.lineWidth = s.width; ctx.strokeStyle = s.color;
+    }
+    ctx.beginPath();
+    ctx.moveTo(s.pts[0].x, s.pts[0].y);
+    if (s.pts.length === 1) ctx.lineTo(s.pts[0].x + 0.1, s.pts[0].y + 0.1);
+    else {
+      for (let i = 1; i < s.pts.length - 1; i++) {
+        ctx.quadraticCurveTo(s.pts[i].x, s.pts[i].y, (s.pts[i].x + s.pts[i+1].x)/2, (s.pts[i].y + s.pts[i+1].y)/2);
+      }
+      const last = s.pts[s.pts.length - 1];
+      ctx.lineTo(last.x, last.y);
+    }
+    ctx.stroke();
+    ctx.restore();
+  });
+}
+function openMemo() {
+  memoOpen = true;
+  $("memoPanel").classList.remove("hidden");
+  $("memoPanel").classList.toggle("overlay-mode", memoOverlay);
+  document.body.classList.toggle("memo-dock-open", !memoOverlay);
+  $("memoBtn").classList.add("active");
+  $("memoModeBtn").textContent = memoOverlay ? "下部へ" : "透過";
+  requestAnimationFrame(resizeMemoCanvas);
+}
+function closeMemo() {
+  memoOpen = false;
+  $("memoPanel").classList.add("hidden");
+  document.body.classList.remove("memo-dock-open");
+  $("memoBtn").classList.remove("active");
+  if (session) $("memoBtn").classList.toggle("has-memo", !!(memoStrokesByQ[currentQ().id] && memoStrokesByQ[currentQ().id].length));
+}
+function setMemoTool(t) {
+  memoTool = t;
+  $("penBlackBtn").classList.toggle("active", t === "black");
+  $("penRedBtn").classList.toggle("active", t === "red");
+  $("eraserBtn").classList.toggle("active", t === "eraser");
+}
+function getCanvasPos(e) { const r = memoCanvas.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+memoCanvas.addEventListener("pointerdown", e => {
+  if (!session) return;
+  e.preventDefault();
+  memoCanvas.setPointerCapture(e.pointerId);
+  drawing = true;
+  const qId = currentQ().id;
+  if (!memoStrokesByQ[qId]) memoStrokesByQ[qId] = [];
+  const scale = Math.max(1, window.innerWidth / 402);
+  curStroke = { tool: memoTool, color: memoTool === "red" ? "#dc2626" : "#111827", width: (memoTool === "red" ? 3.2 : 2.6) * scale, pts: [getCanvasPos(e)] };
+  memoStrokesByQ[qId].push(curStroke);
+  redrawMemo();
+});
+memoCanvas.addEventListener("pointermove", e => { if (!drawing || !curStroke) return; e.preventDefault(); curStroke.pts.push(getCanvasPos(e)); redrawMemo(); });
+function endStroke() {
+  if (!drawing) return;
+  drawing = false; curStroke = null;
+  if (session) $("memoBtn").classList.toggle("has-memo", !!(memoStrokesByQ[currentQ().id] && memoStrokesByQ[currentQ().id].length));
+}
+memoCanvas.addEventListener("pointerup", endStroke);
+memoCanvas.addEventListener("pointercancel", endStroke);
+window.addEventListener("resize", () => { if (memoOpen) resizeMemoCanvas(); });
+
+// ===== EVENTS =====
+$("fontSizeBtn").onclick = () => {
+  store.prefs.fontLg = !store.prefs.fontLg;
+  saveStore();
+  renderHome();
+  showToast(store.prefs.fontLg ? "文字サイズ：大 に切替" : "文字サイズ：標準 に切替");
+};
+$("startAllBtn").onclick = () => startSession({ title: "🚀 7弱点すべて総仕上げ（21問）", qIds: QUESTIONS.map(q => q.id), idx: 0, answers: {}, sec: 0, streak: 0 });
+$("lessonStartBtn").onclick = () => {
+  const th = THEMES[pendingThemeKey];
+  const ids = QUESTIONS.filter(q => q.theme === pendingThemeKey).map(q => q.id);
+  startSession({ title: th.title, qIds: ids, idx: 0, answers: {}, sec: 0, streak: 0 });
+};
+$("lessonBackBtn").onclick = renderHome;
+$("resumeBtn").onclick = () => { if (store.session) startSession(store.session); };
+$("discardResumeBtn").onclick = () => { store.session = null; saveStore(); renderHome(); showToast("途中セーブを破棄しました"); };
+$("revengeCard").onclick = () => {
+  const ids = getRevengeIds();
+  if (ids.length) startSession({ title: "🔥 間違い・苦手 集中リベンジ", qIds: ids, idx: 0, answers: {}, sec: 0, streak: 0 });
+};
+$("backMenuBtn").onclick = () => { persistSession(); renderHome(); showToast("💾 進捗を保存しました"); };
+$("goMenuBtn").onclick = renderHome;
+$("starBtn").onclick = () => {
+  const q = currentQ();
+  if (store.starred[q.id]) { delete store.starred[q.id]; showToast("苦手マーク解除"); }
+  else { store.starred[q.id] = true; showToast("★ 苦手ストックに追加"); }
+  saveStore(); renderQuestion();
+};
+$("inlineGuideBtn").onclick = () => {
+  const hidden = $("inlineGuideBox").classList.toggle("hidden");
+  $("inlineGuideArrow").textContent = hidden ? "▼" : "▲";
+};
+$("hintBtn").onclick = () => {
+  hintStage = hintStage === 0 ? 1 : 0;
+  renderHint();
+  if (hintStage > 0) $("hintBox").scrollIntoView({ behavior: "smooth", block: "nearest" });
+};
+$("memoBtn").onclick = () => memoOpen ? closeMemo() : openMemo();
+$("closeMemoBtn").onclick = closeMemo;
+$("penBlackBtn").onclick = () => setMemoTool("black");
+$("penRedBtn").onclick = () => setMemoTool("red");
+$("eraserBtn").onclick = () => setMemoTool("eraser");
+$("undoBtn").onclick = () => { const a = memoStrokesByQ[currentQ().id]; if (a && a.length) { a.pop(); redrawMemo(); } };
+$("clearMemoBtn").onclick = () => { memoStrokesByQ[currentQ().id] = []; redrawMemo(); $("memoBtn").classList.remove("has-memo"); };
+$("memoModeBtn").onclick = () => { memoOverlay = !memoOverlay; openMemo(); showToast(memoOverlay ? "透過モード" : "下部メモモード"); };
+$("prevBtn").onclick = () => { if (session.idx > 0) { session.idx--; persistSession(); renderQuestion(); window.scrollTo({ top: 0 }); } };
+$("nextBtn").onclick = () => { if (session.idx < session.qIds.length - 1) { session.idx++; persistSession(); renderQuestion(); window.scrollTo({ top: 0 }); } };
+$("finishBtn").onclick = showResult;
+$("openMapBtn").onclick = openMapSheet;
+$("closeMapBtn").onclick = () => $("mapSheet").classList.add("hidden");
+$("mapSheet").onclick = e => { if (e.target === $("mapSheet")) $("mapSheet").classList.add("hidden"); };
+
+$("copyReportHomeBtn").onclick = () => copyTextWithFallback(buildProgressReport(), "📊 進捗レポートをコピーしました！");
+$("copyReportResBtn").onclick = () => copyTextWithFallback(buildProgressReport(), "📊 結果レポートをコピーしました！");
+
+$("exportBtn").onclick = () => {
+  const code = btoa(unescape(encodeURIComponent(JSON.stringify(store))));
+  copyTextWithFallback(code, "セーブコードをコピーしました");
+};
+$("importBtn").onclick = () => {
+  const ta = $("backupTa");
+  if (ta.classList.contains("hidden")) { ta.classList.remove("hidden"); ta.value = ""; ta.focus(); showToast("コードを貼って再タップ"); return; }
+  try {
+    const dec = JSON.parse(decodeURIComponent(escape(atob(ta.value.trim()))));
+    if (!dec || typeof dec !== "object") throw new Error("invalid");
+    store = Object.assign(defaultStore(), dec);
+    saveStore(); renderHome(); showToast("✅ セーブデータを復元しました");
+  } catch (e) { showToast("❌ コード形式が正しくありません"); }
+};
+$("resetAllBtn").onclick = () => {
+  if (confirm("21問ドリルの進捗を初期化しますか？")) { store = defaultStore(); saveStore(); renderHome(); showToast("初期化しました"); }
+};
+
+window.addEventListener("pagehide", () => { if (session) persistSession(); });
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden" && session) persistSession(); });
+
+renderHome();
+</script>
+</body>
+</html>
